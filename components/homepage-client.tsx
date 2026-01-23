@@ -162,13 +162,60 @@ export function HomepageClient({ mainStories, sidebarStories }: Props) {
               </p>
             </div>
 
-            {/* Right Column - Image Placeholder */}
-            <div className="hidden lg:flex lg:col-span-2 bg-[#e8e2d9] items-center justify-center min-h-[300px]">
-              <div className="text-center text-stone-400 p-8">
-                <div className="w-32 h-48 mx-auto border-4 border-[#d5cec3] rounded-3xl mb-4 flex items-center justify-center">
-                  <div className="w-24 h-40 bg-[#d5cec3] rounded-2xl" />
+            {/* Right Column - Hampton-Style Phone */}
+            <div className="hidden lg:flex lg:col-span-2 items-end justify-center overflow-hidden">
+              <div
+                className="relative mb-[-80px]"
+                style={{ transform: "rotate(6deg)" }}
+              >
+                {/* Phone frame - black */}
+                <div className="relative w-[280px] h-[500px] bg-gradient-to-b from-stone-800 to-stone-900 rounded-[3rem] p-2 shadow-xl border border-stone-700">
+                  {/* Side buttons */}
+                  <div className="absolute -left-1 top-24 w-1 h-8 bg-stone-700 rounded-l-sm" />
+                  <div className="absolute -left-1 top-36 w-1 h-12 bg-stone-700 rounded-l-sm" />
+                  <div className="absolute -right-1 top-28 w-1 h-16 bg-stone-700 rounded-r-sm" />
+
+                  {/* Dynamic Island / Notch area */}
+                  <div className="absolute top-4 left-1/2 -translate-x-1/2 w-24 h-7 bg-stone-900 rounded-full z-10" />
+
+                  {/* Screen */}
+                  <div className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden">
+                    {/* Newsletter header - dark with cream text */}
+                    <div className="bg-stone-900 px-6 py-8 pt-12 text-center">
+                      <h3
+                        className="text-lg font-bold tracking-wide text-[#d4c5a9]"
+                        style={{ fontFamily: "Crimson Text, serif" }}
+                      >
+                        Tanzania Business Journal
+                      </h3>
+                    </div>
+
+                    {/* Newsletter content */}
+                    <div className="px-5 py-6">
+                      <p
+                        className="text-base font-semibold text-stone-900 mb-3 leading-snug"
+                        style={{ fontFamily: "Crimson Text, serif" }}
+                      >
+                        Welcome to <em>Weekly Round-Up</em>!
+                      </p>
+
+                      <p className="text-sm text-stone-600 leading-relaxed mb-4">
+                        Every week we bring you the deals, policy shifts, and market moves
+                        shaping East Africa's fastest-growing economy.
+                      </p>
+
+                      <p className="text-sm text-stone-600 leading-relaxed mb-4">
+                        From mining expansions to fintech funding rounds,
+                        we make sure you never miss what matters.
+                      </p>
+
+                      <p className="text-sm text-stone-600 leading-relaxed">
+                        This week: World Bank projects <strong>6.2% GDP growth</strong>,
+                        M-Kopa raises $25M, and China commits to TAZARA...
+                      </p>
+                    </div>
+                  </div>
                 </div>
-                <p className="text-sm">Phone mockup</p>
               </div>
             </div>
           </div>
