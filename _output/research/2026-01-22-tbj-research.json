@@ -1,0 +1,166 @@
+{
+  "date": "2026-01-22",
+  "generatedAt": "2026-01-22T11:30:00Z",
+  "searchesPerformed": [
+    "Tanzania business news January 2026",
+    "Tanzania startup funding investment 2026",
+    "Tanzania fintech banking news 2026",
+    "Vodacom Tanzania NMB CRDB bank news January 2026",
+    "Tanzania port infrastructure TAZARA railway 2026",
+    "Tanzania TRA revenue collection TANESCO 2026",
+    "Tanzania M&A acquisition deal partnership January 2026",
+    "Dar es Salaam investment project 2026"
+  ],
+  "sourcesChecked": [
+    "The Citizen Tanzania",
+    "Daily News Tanzania",
+    "The Chanzo",
+    "Xinhua",
+    "Lusaka Times",
+    "Railway Supply",
+    "Al Jazeera",
+    "TanzaniaInvest",
+    "Fintech News Africa",
+    "African Markets"
+  ],
+  "storiesFound": 18,
+  "stories": {
+    "topStories": [
+      {
+        "headline": "World Bank Projects 6.2% Economic Growth for Tanzania in 2026",
+        "summary": "Tanzania projected to be among top three performers in East African Community, with growth driven by agriculture, mining, and construction",
+        "source": "The Citizen Tanzania / World Bank",
+        "url": "https://www.thecitizen.co.tz/tanzania/business/world-bank-projects-6-2-percent-economic-growth-for-tanzania-in-2026-5330860",
+        "date": "2026-01-08",
+        "keyFacts": [
+          "6.2% GDP growth forecast for 2026",
+          "Only Rwanda expected to grow faster in EAC at 7.2%",
+          "Inflation averaged 3.5% in Q4 2025",
+          "Growth driven by agriculture, mining, construction"
+        ]
+      },
+      {
+        "headline": "Tanzania Investment Hits $11 Billion as Country Enters Top 10 African Destinations",
+        "summary": "915 projects registered in 2025, up from 901 in 2024, with Tanzania climbing to 9th among African investment destinations",
+        "source": "The Citizen Tanzania",
+        "url": "https://www.thecitizen.co.tz/tanzania/business/where-the-money-comes-from-as-tanzania-investment-hits-11bn-5312564",
+        "date": "2026-01-15",
+        "keyFacts": [
+          "915 investment projects registered in 2025",
+          "$10.95 billion in capital flow",
+          "161,600+ jobs expected to be created",
+          "Moved from 12th to 9th in Africa rankings"
+        ]
+      },
+      {
+        "headline": "China Invests $1.4 Billion in TAZARA Railway Modernization",
+        "summary": "30-year BOT concession awarded to CCECC will boost freight capacity from 100,000 to 2.4 million tonnes annually",
+        "source": "Railway Supply / Lusaka Times",
+        "url": "https://www.railway.supply/en/tanzania-invests-in-tazara-railway-development/",
+        "date": "2026-01-12",
+        "keyFacts": [
+          "$1.4 billion total investment from CCECC",
+          "$1 billion for track repairs, $400 million for locomotives",
+          "30-year build-operate-transfer concession",
+          "Capacity increase from 100K to 2.4M tonnes/year"
+        ]
+      },
+      {
+        "headline": "TRA Breaks Record with TZS 4.13 Trillion December Collection",
+        "summary": "Tanzania Revenue Authority exceeded monthly target by 2.9%, supporting goal to increase revenue-to-GDP ratio",
+        "source": "The Chanzo",
+        "url": "https://thechanzo.com/2026/01/02/tanzanias-revenue-authority-breaks-collection-record-with-sh4-13-trillion-haul",
+        "date": "2026-01-02",
+        "keyFacts": [
+          "TZS 4.13 trillion collected in December 2025",
+          "Exceeded TZS 4.01 trillion target by 2.9%",
+          "Annual target: TZS 36.06 trillion",
+          "Revenue-to-GDP ratio target: 14.1%"
+        ]
+      }
+    ],
+    "deals": [
+      {
+        "headline": "DP World Invests TZS 214 Billion in Dar es Salaam Port Expansion",
+        "summary": "Part of $250 million five-year commitment under Dar es Salaam Maritime Gateway Program",
+        "source": "The Chanzo",
+        "url": "https://thechanzo.com/2024/11/01/tanzania-government-flaunts-sh-214-billion-investment-by-dp-world-in-its-port/",
+        "date": "2026-01-18",
+        "keyFacts": [
+          "TZS 214 billion invested so far",
+          "Total commitment: TZS 675 billion ($250M)",
+          "World Bank-supported DMGP extended to 2026",
+          "Electrical upgrades at berths 1-7 ongoing"
+        ]
+      },
+      {
+        "headline": "FUNGUO Programme Grants $1.5 Million to 42 Tanzanian Startups",
+        "summary": "EU-UNDP program provides catalytic grants and soft loans with 40% dedicated to women-led businesses",
+        "source": "EEAS / UNDP Tanzania",
+        "url": "https://www.eeas.europa.eu/delegations/tanzania/unlocking-tanzania%E2%80%99s-entrepreneurial-potential-dynamic-future_en",
+        "date": "2026-01-10",
+        "keyFacts": [
+          "$1.5 million granted to 42 startups",
+          "TZS 5.3 billion (EUR 1.8M) total funding pool",
+          "40% dedicated to women-led businesses",
+          "Investees raised additional TZS 45.6 billion"
+        ]
+      },
+      {
+        "headline": "Government Invests $10 Million in Pharmaceutical Manufacturing",
+        "summary": "Initiative to establish local production of pharmaceuticals and medical devices in Mloganzila and Kibaha",
+        "source": "Daily News Tanzania",
+        "url": "https://dailynews.co.tz/tanzania-embarks-on-large-scale-production-of-pharmaceutical-medical-equipment/",
+        "date": "2026-01-19",
+        "keyFacts": [
+          "$10 million for laboratory infrastructure",
+          "Manufacturing centers in Mloganzila and Kibaha",
+          "Aimed at reducing import dependency",
+          "Announced January 19, 2026 in Dar es Salaam"
+        ]
+      }
+    ],
+    "inBrief": [
+      {
+        "company": "CRDB Bank",
+        "brief": "dominates DSE equity trading with 1.85 million shares traded",
+        "source": "Daily News Tanzania"
+      },
+      {
+        "company": "NMB Bank",
+        "brief": "shares gain 2.96% as banking sector leads market",
+        "source": "African Markets"
+      },
+      {
+        "company": "Vodacom Tanzania",
+        "brief": "stock rises 3.97% to TZS 785",
+        "source": "African Markets"
+      },
+      {
+        "company": "Coop Bank Tanzania",
+        "brief": "launches CooPesa mobile banking app",
+        "source": "Fintech News Africa"
+      },
+      {
+        "company": "Kidunda Dam",
+        "brief": "TZS 329B project expected to receive water by April 2026",
+        "source": "The Citizen Tanzania"
+      },
+      {
+        "company": "UDSM Kagera Campus",
+        "brief": "TZS 14.9B campus set to open March 2026",
+        "source": "The Citizen Tanzania"
+      },
+      {
+        "company": "TAZARA",
+        "brief": "Mukuba Passenger Train Service resumes February 10",
+        "source": "Zambian Observer"
+      },
+      {
+        "company": "Fintech Festival Tanzania",
+        "brief": "scheduled for August 20-21, 2026 at JNICC",
+        "source": "Fintech Festival Tanzania"
+      }
+    ]
+  }
+}

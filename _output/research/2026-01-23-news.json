@@ -1,0 +1,229 @@
+{
+  "date": "2026-01-23",
+  "mode": "news",
+  "timeWindow": {
+    "from": "2026-01-16T00:00:00Z",
+    "to": "2026-01-23T23:59:59Z"
+  },
+  "searchesPerformed": [
+    "Tanzania business news January 2026",
+    "Bank of Tanzania announcement January 2026",
+    "Tanzania corporate results earnings 2026",
+    "Tanzania infrastructure project 2026",
+    "Tanzania regulation policy business 2026",
+    "NMB Bank Tanzania CRDB Bank news January 2026",
+    "TANESCO Tanzania power electricity 2026",
+    "Tanzania mining sector gold 2026"
+  ],
+  "sourcesChecked": [
+    "The Citizen Tanzania",
+    "Daily News Tanzania",
+    "The Chanzo",
+    "TanzaniaInvest",
+    "Xinhua Africa",
+    "World Oil",
+    "Energy Capital Power",
+    "African Markets",
+    "Bank of Tanzania"
+  ],
+  "newsFound": 12,
+  "newsAfterDedup": 8,
+  "rejectedForStaleness": [
+    {
+      "headline": "Non-Citizen Business Restrictions Published",
+      "sourceUrl": "https://www.dentons.com/en/insights/alerts/2025/july/29/tanzania-issues-the-business-licensing-prohibition-of-business-activities-for-non-citizens",
+      "datePublished": "2025-07-29",
+      "ageInDays": 178,
+      "reason": "Source article older than 7 days - policy from July 2025"
+    }
+  ],
+  "news": [
+    {
+      "type": "news",
+      "headline": "Bank of Tanzania Holds Key Interest Rate at 5.75%",
+      "category": "regulation",
+      "storyType": "policy",
+      "source": "The Chanzo",
+      "sourceUrl": "https://thechanzo.com/2026/01/09/bank-of-tanzania-holds-key-interest-rate-steady-amid-stable-inflation",
+      "datePublished": "2026-01-08",
+      "keyFacts": [
+        "Central bank rate (CBR) unchanged at 5.75% for Q1 2026",
+        "Third consecutive quarter with rate held steady",
+        "Inflation within target range of 3%-5%",
+        "Mainland GDP growth projected at 6% for Q1 2026",
+        "Zanzibar expected to grow 7.2%"
+      ],
+      "impactSummary": "Supportive monetary policy stance maintains favorable borrowing conditions for businesses while keeping inflation controlled",
+      "relatedEntities": ["Bank of Tanzania", "Governor Emmanuel Tutuba"],
+      "numbers": {
+        "value": 5.75,
+        "unit": "percent",
+        "comparison": "unchanged from Q4 2025"
+      },
+      "score": 10
+    },
+    {
+      "type": "news",
+      "headline": "World Bank Projects 6.2% Economic Growth for Tanzania in 2026",
+      "category": "regulation",
+      "storyType": "economic",
+      "source": "The Citizen",
+      "sourceUrl": "https://www.thecitizen.co.tz/tanzania/business/world-bank-projects-6-2-percent-economic-growth-for-tanzania-in-2026-5330860",
+      "datePublished": "2026-01-22",
+      "keyFacts": [
+        "Tanzania ranked among top 3 EAC performers",
+        "Only Rwanda projected to grow faster at 7.2%",
+        "Growth driven by agriculture, mining, construction",
+        "Inflation averaged 3.5% in Q4 2025",
+        "Economy currently estimated at $85 billion"
+      ],
+      "impactSummary": "Strong growth projection confirms Tanzania's position as one of East Africa's most dynamic economies",
+      "relatedEntities": ["World Bank", "East African Community"],
+      "numbers": {
+        "value": 6.2,
+        "unit": "percent GDP growth",
+        "comparison": "among top 3 in EAC"
+      },
+      "score": 9
+    },
+    {
+      "type": "news",
+      "headline": "EACOP Pipeline Reaches 79% Completion, July 2026 Target",
+      "category": "infrastructure",
+      "storyType": "infrastructure",
+      "source": "The Citizen",
+      "sourceUrl": "https://www.thecitizen.co.tz/tanzania/news/national/eacop-project-reaches-79pc-as-tanzania-uganda-eye-july-2026-completion-5316804",
+      "datePublished": "2026-01-20",
+      "keyFacts": [
+        "Construction at 79% completion",
+        "July 2026 completion target on track",
+        "$4 billion total investment",
+        "Over 10,000 Tanzanians employed",
+        "Six pumping stations, four in Tanzania"
+      ],
+      "impactSummary": "Mega infrastructure project nearing completion will transform East African oil exports and create lasting economic impact",
+      "relatedEntities": ["TotalEnergies", "CNOOC", "Tanzania Petroleum Development Corporation"],
+      "numbers": {
+        "value": 4000000000,
+        "unit": "USD investment",
+        "comparison": "largest oil pipeline in Africa"
+      },
+      "score": 9
+    },
+    {
+      "type": "news",
+      "headline": "Tanzania Investment Hits Record $11 Billion in 2025",
+      "category": "deals",
+      "storyType": "economic",
+      "source": "The Citizen",
+      "sourceUrl": "https://www.thecitizen.co.tz/tanzania/business/where-the-money-comes-from-as-tanzania-investment-hits-11bn-5312564",
+      "datePublished": "2026-01-18",
+      "keyFacts": [
+        "915 investment projects registered in 2025",
+        "Capital flow reached $10.95 billion",
+        "Up from $9.3 billion in 2024 (18% increase)",
+        "Expected to create 161,600+ jobs",
+        "Tanzania now 9th in Africa (up from 12th)"
+      ],
+      "impactSummary": "Record investment inflows signal strong investor confidence and improving business environment",
+      "relatedEntities": ["Tanzania Investment Centre", "RMB Africa"],
+      "numbers": {
+        "value": 10950000000,
+        "unit": "USD",
+        "comparison": "up from $9.3B in 2024"
+      },
+      "score": 10
+    },
+    {
+      "type": "news",
+      "headline": "Bank of Tanzania Issues Non-Interest Banking Regulations",
+      "category": "regulation",
+      "storyType": "policy",
+      "source": "Clyde & Co",
+      "sourceUrl": "https://www.clydeco.com/en/insights/2026/01/the-bank-of-tanzania-issues-the-banking-and-financ",
+      "datePublished": "2026-01-15",
+      "keyFacts": [
+        "New regulations for Islamic banking (Shari'ah-compliant)",
+        "Expands access to non-interest banking services",
+        "Part of financial inclusion strategy",
+        "Banks can now offer Shari'ah-compliant products"
+      ],
+      "impactSummary": "Regulatory framework enables Islamic banking services, expanding financial inclusion options for Tanzania's Muslim population",
+      "relatedEntities": ["Bank of Tanzania"],
+      "numbers": null,
+      "score": 7
+    },
+    {
+      "type": "news",
+      "headline": "Ntorya Gas Project on Track for 2026 First Gas",
+      "category": "energy",
+      "storyType": "infrastructure",
+      "source": "Energy Capital Power",
+      "sourceUrl": "https://energycapitalpower.com/tanzanias-ntorya-gas-project-advances-toward-2026-start-up/",
+      "datePublished": "2026-01-17",
+      "keyFacts": [
+        "Pipeline manufacturing completed",
+        "Delivery to site expected late January 2026",
+        "Pipeline installation Q3 2026",
+        "$50+ million 2026 work program approved",
+        "Led by ARA Petroleum Tanzania and Aminex"
+      ],
+      "impactSummary": "Domestic gas development advances Tanzania's energy security and reduces import dependence",
+      "relatedEntities": ["ARA Petroleum Tanzania", "Aminex", "Madimba gas plant"],
+      "numbers": {
+        "value": 50000000,
+        "unit": "USD budget",
+        "comparison": "2026 work program"
+      },
+      "score": 8
+    },
+    {
+      "type": "news",
+      "headline": "NMB Bank Becomes Most Valuable Company on DSE",
+      "category": "fintech",
+      "storyType": "corporate",
+      "source": "Daily News",
+      "sourceUrl": "https://dailynews.co.tz/dse-closes-week-with-slight-increase/",
+      "datePublished": "2026-01-16",
+      "keyFacts": [
+        "Market cap reached TZS 4.2 trillion",
+        "Share price climbed from TZS 5,350 to TZS 8,410 in 2025",
+        "Currently trading at TZS 9,120 (Jan 2026)",
+        "57% share price gain in 2025",
+        "Holds 23% of net loans, 30% of banking profitability"
+      ],
+      "impactSummary": "NMB's market leadership reflects strong banking sector performance and investor confidence in Tanzania's financial sector",
+      "relatedEntities": ["NMB Bank", "Dar es Salaam Stock Exchange"],
+      "numbers": {
+        "value": 4200000000000,
+        "unit": "TZS market cap",
+        "comparison": "#1 on DSE"
+      },
+      "score": 8
+    },
+    {
+      "type": "news",
+      "headline": "Mining Output Approaches $1 Billion as Gold Production Surges",
+      "category": "mining",
+      "storyType": "economic",
+      "source": "The Citizen",
+      "sourceUrl": "https://www.thecitizen.co.tz/tanzania/business/tanzania-s-mineral-output-nears-1bn-as-gold-diamond-production-surge-5276500",
+      "datePublished": "2026-01-19",
+      "keyFacts": [
+        "Mineral output hit $991.1 million by Q3 2025",
+        "23% increase from $806.2 million in March 2025",
+        "Gold production: 10,574 kg (highest on record)",
+        "Gold accounts for 80%+ of mineral exports",
+        "Momentum expected to continue into 2026"
+      ],
+      "impactSummary": "Record mining output demonstrates sector's growing contribution to GDP and export earnings",
+      "relatedEntities": ["Tanzania Chamber of Mines", "Barrick Gold", "AngloGold Ashanti"],
+      "numbers": {
+        "value": 991100000,
+        "unit": "USD",
+        "comparison": "up 23% from Q1 2025"
+      },
+      "score": 8
+    }
+  ]
+}

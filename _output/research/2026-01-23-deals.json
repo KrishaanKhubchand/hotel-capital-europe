@@ -1,0 +1,196 @@
+{
+  "date": "2026-01-23",
+  "timeWindow": {
+    "from": "2026-01-21T00:00:00Z",
+    "to": "2026-01-23T12:00:00Z"
+  },
+  "searchesPerformed": [
+    "Tanzania startup funding 2026",
+    "Tanzania acquisition deal 2026",
+    "Tanzania investment partnership 2026",
+    "East Africa venture capital Tanzania 2026",
+    "Dar es Salaam fintech funding 2026",
+    "Tanzania M&A announcement January 2026",
+    "Tanzania raises funding January 2026",
+    "Tanzania agritech funding 2026",
+    "Tanzania mining deal investment 2025 2026",
+    "Tanzania fintech raises funding 2025 2026",
+    "Tanzania energy solar funding deal 2026"
+  ],
+  "sourcesChecked": [
+    "Disrupt Africa",
+    "TechCabal",
+    "The Citizen Tanzania Business",
+    "TanzaniaInvest",
+    "Ecofin Agency",
+    "Travel and Tour World",
+    "Energy Capital Power",
+    "Fintech Global",
+    "Daba Finance"
+  ],
+  "dealsFound": 7,
+  "dealsAfterDedup": 7,
+  "deals": [
+    {
+      "headline": "I&M Group Acquires Additional 15% Stake in Tanzania Banking Subsidiary",
+      "company": "I&M Bank Tanzania",
+      "acquirer": "I&M Group",
+      "dealType": "acquisition",
+      "amount": null,
+      "currency": "USD",
+      "stakePercentage": "95.5% total (15% additional)",
+      "previousOwners": ["Proparco", "Microfinance East Africa Ltd (MEAL)"],
+      "sector": "banking",
+      "useOfFunds": "Strategic consolidation of East African banking operations",
+      "source": "Ecofin Agency",
+      "sourceUrl": "https://www.ecofinagency.com/news-finances/1901-52059-east-africa-s-i-m-group-raises-stake-in-tanzania-unit-to-95-5",
+      "datePublished": "2026-01-16",
+      "location": "Dar es Salaam, Tanzania",
+      "keyFacts": [
+        "I&M Group now holds 95.5% stake, up from 84.9%",
+        "Proparco and MEAL exit after ~15 years investment",
+        "All regulatory approvals obtained",
+        "Tanzania banking sector has assets equivalent to 30% of GDP",
+        "Strengthens governance control and capital allocation in Tanzania"
+      ],
+      "score": 11
+    },
+    {
+      "headline": "Tanzania Wildlife Authority Signs $24M Investment Deal with GBP Trading",
+      "company": "Tanzania Wildlife Management Authority (TAWA)",
+      "partner": "GBP Trading Ltd",
+      "dealType": "partnership",
+      "amount": 24000000,
+      "currency": "USD",
+      "investors": ["GBP Trading Ltd"],
+      "sector": "tourism",
+      "useOfFunds": "Tourism infrastructure, 190 new accommodation beds, access road upgrades",
+      "source": "Travel and Tour World",
+      "sourceUrl": "https://www.travelandtourworld.com/news/article/tanzania-signs-major-tourism-investment-deals-to-enhance-infrastructure-and-conservation-heres-all-you-need-to-know/",
+      "datePublished": "2026-01-16",
+      "location": "Dar es Salaam, Tanzania",
+      "keyFacts": [
+        "Five investment agreements signed",
+        "Covers Mpanga-Kipengere, Kijereshi, and Wami-Mbiki areas",
+        "Expected to generate $3.7M annual revenue",
+        "Part of TAWA's 5-year Revenue Enhancement Strategy",
+        "Signed at Julius Nyerere International Convention Centre"
+      ],
+      "score": 12
+    },
+    {
+      "headline": "Kuunda Raises $7.5M Pre-Series A for Embedded Fintech Expansion",
+      "company": "Kuunda",
+      "dealType": "fundraising",
+      "amount": 7500000,
+      "currency": "USD",
+      "roundType": "Pre-Series A",
+      "investors": ["Portugal Gateway Fund", "Seedstars Africa Ventures", "4Di Capital", "Accion Ventures", "Nedbank", "E4E Africa"],
+      "sector": "fintech",
+      "useOfFunds": "Regional expansion across East Africa",
+      "source": "Fintech Global",
+      "sourceUrl": "https://fintech.global/2025/10/16/kuunda-raises-7-5m-to-grow-embedded-liquidity-in-africa/",
+      "datePublished": "2025-10-16",
+      "location": "Dar es Salaam, Tanzania",
+      "keyFacts": [
+        "Offers embedded working-capital solutions for financial institutions",
+        "Facilitated over $3 billion in loans for partners",
+        "Disburses $100M+ in credit monthly to 2 million users",
+        "Operates in Tanzania, Kenya, Uganda, Malawi, Mozambique, Pakistan",
+        "Repeat investors from previous rounds"
+      ],
+      "score": 13
+    },
+    {
+      "headline": "MazaoHub Raises $2M Pre-Seed for AI-Powered Climate-Smart Farming",
+      "company": "MazaoHub",
+      "dealType": "fundraising",
+      "amount": 2000000,
+      "currency": "USD",
+      "roundType": "Pre-Seed",
+      "investors": ["Catalyst Fund", "Nordic Impact Fund", "Mercy Corps Ventures", "elea Foundation", "Impacc", "DOB Equity", "Livelihood Impact Fund"],
+      "sector": "agritech",
+      "useOfFunds": "Scale soil kits production, expand farmer clinics, grow CropSupply.com platform",
+      "source": "Disrupt Africa",
+      "sourceUrl": "https://disruptafrica.com/2025/09/22/tanzanias-mazaohub-raises-2m-pre-seed-to-scale-ai-powered-climate-smart-farming-across-africa/",
+      "datePublished": "2025-09-22",
+      "location": "Dar es Salaam, Tanzania",
+      "keyFacts": [
+        "$1.5M equity led by Catalyst Fund",
+        "$500K non-dilutive from Livelihood Impact Fund",
+        "Founded in 2023, uses AI and soil sensors",
+        "Partnership with CRDB Bank Foundation for farmer credit",
+        "Expected to benefit 500,000+ farmers"
+      ],
+      "score": 10
+    },
+    {
+      "headline": "Lifezone Metals Raises $75M for Kabanga Nickel Project",
+      "company": "Lifezone Metals",
+      "dealType": "fundraising",
+      "amount": 75000000,
+      "currency": "USD",
+      "investors": [],
+      "sector": "mining",
+      "useOfFunds": "Grid upgrades, railway infrastructure, drilling at Kabanga nickel project",
+      "source": "Energy Capital Power",
+      "sourceUrl": "https://energycapitalpower.com/tanzanias-mining-sector-drives-record-investment-inflows-in-2025/",
+      "datePublished": "2025-12-01",
+      "location": "Ngara, Tanzania",
+      "keyFacts": [
+        "High-grade nickel project in western Tanzania",
+        "UK-based mining company",
+        "Funds support infrastructure and exploration",
+        "Part of Tanzania's critical minerals strategy",
+        "Tanzania targeting top African mining destination status"
+      ],
+      "score": 14
+    },
+    {
+      "headline": "Volt Resources Secures $11.1M for Bunyu Graphite Mine Development",
+      "company": "Volt Resources",
+      "partner": "Unbounded Opportunities Fund SPC",
+      "dealType": "fundraising",
+      "amount": 11100000,
+      "currency": "USD",
+      "investors": ["Unbounded Opportunities Fund SPC"],
+      "sector": "mining",
+      "useOfFunds": "Accelerate Bunyu Graphite Mine and Processing Facility development",
+      "source": "Energy Capital Power",
+      "sourceUrl": "https://energycapitalpower.com/tanzanias-mining-sector-drives-record-investment-inflows-in-2025/",
+      "datePublished": "2025-11-01",
+      "location": "Tanzania",
+      "keyFacts": [
+        "Australian mining company",
+        "Equity financing arrangement",
+        "Part of Tanzania's graphite sector expansion",
+        "Tanzania positioning as global graphite supplier",
+        "Supports EV battery supply chain"
+      ],
+      "score": 12
+    },
+    {
+      "headline": "AFD Commits €130M for Tanzania's First Grid-Connected Solar Plant",
+      "company": "TANESCO",
+      "partner": "Agence Française de Développement (AFD)",
+      "dealType": "grant",
+      "amount": 130000000,
+      "currency": "EUR",
+      "investors": ["AFD", "European Union"],
+      "sector": "energy",
+      "useOfFunds": "50MW solar PV plant in Shinyanga, smart grid upgrades",
+      "source": "AFD / TanzaniaInvest",
+      "sourceUrl": "https://www.tanzaniainvest.com/energy/shinyanga-solar-power-project-agreement",
+      "datePublished": "2025-10-01",
+      "location": "Kishapu District, Shinyanga, Tanzania",
+      "keyFacts": [
+        "First solar PV plant connected to Tanzania's national grid",
+        "Full capacity 150MW - largest in East Africa",
+        "€130M (~TZS 366 billion) financing",
+        "Includes smart grid transmission upgrades",
+        "Combination of AFD loans and EU grants"
+      ],
+      "score": 15
+    }
+  ]
+}

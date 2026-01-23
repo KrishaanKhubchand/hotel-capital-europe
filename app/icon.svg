@@ -1,0 +1,6 @@
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dark Navy Blue rounded square background -->
+  <rect width="32" height="32" rx="6" ry="6" fill="#1a2744"/>
+  <!-- TBJ monogram in white -->
+  <text x="16" y="22" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="white">TBJ</text>
+</svg>

@@ -1,0 +1,55 @@
+---
+slug: {{SLUG}}
+headline: {{HEADLINE}}
+deck: {{DECK}}
+category: deals
+type: News
+date: {{DATE}}
+author:
+  name: TBJ Newsroom
+  role: Staff
+  email: newsroom@tanzaniabusinessjournal.com
+readTime: 3 min read
+isPremium: false
+sourceUrl: {{SOURCE_URL}}
+deal:
+  amount: {{AMOUNT}}
+  currency: {{CURRENCY}}
+  dealType: {{DEAL_TYPE}}
+  investors: {{INVESTORS}}
+  company: {{COMPANY}}
+---
+
+{{LEAD_PARAGRAPH}}
+
+## The Deal
+
+{{DEAL_PARAGRAPH}}
+
+- {{DEAL_BULLET_1}}
+- {{DEAL_BULLET_2}}
+- {{DEAL_BULLET_3}}
+
+## Why It Matters
+
+{{CONTEXT_PARAGRAPH}}
+
+- {{CONTEXT_BULLET_1}}
+- {{CONTEXT_BULLET_2}}
+- {{CONTEXT_BULLET_3}}
+
+## Company Background
+
+{{BACKGROUND_PARAGRAPH}}
+
+- {{BACKGROUND_BULLET_1}}
+- {{BACKGROUND_BULLET_2}}
+- {{BACKGROUND_BULLET_3}}
+
+## What's Next
+
+{{NEXT_PARAGRAPH}}
+
+- {{NEXT_BULLET_1}}
+- {{NEXT_BULLET_2}}
+- {{NEXT_BULLET_3}}

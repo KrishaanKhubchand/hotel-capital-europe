@@ -1,0 +1,71 @@
+{
+  "lastResearchRun": "2026-01-23T18:30:00Z",
+  "lastResearchMode": "news",
+  "lastWriteRun": "2026-01-23T18:45:00Z",
+  "lastPublishRun": "2026-01-23T19:30:00Z",
+  "publishedSlugs": [
+    "tanesco-afd-solar-130m-eur",
+    "lifezone-metals-kabanga-nickel-75m",
+    "kuunda-fintech-pre-series-a-7m",
+    "tawa-gbp-trading-tourism-24m",
+    "tanzania-investment-11b-jan-2026",
+    "bot-rate-hold-jan-2026",
+    "world-bank-growth-forecast-jan-2026",
+    "eacop-79-percent-jan-2026",
+    "nmb-bank-most-valuable-jan-2026"
+  ],
+  "pendingDrafts": [],
+  "fingerprints": {
+    "tanesco-afd-solar-130m-eur": {
+      "company": "tanesco",
+      "amount": 130000000,
+      "type": "partnership"
+    },
+    "lifezone-metals-kabanga-nickel-75m": {
+      "company": "lifezone metals",
+      "amount": 75000000,
+      "type": "fundraising"
+    },
+    "kuunda-fintech-pre-series-a-7m": {
+      "company": "kuunda",
+      "amount": 7500000,
+      "type": "fundraising"
+    },
+    "tawa-gbp-trading-tourism-24m": {
+      "company": "tawa",
+      "amount": 24000000,
+      "type": "partnership"
+    }
+  },
+  "newsFingerprints": {
+    "bot-rate-hold-jan-2026": {
+      "topic": "monetary policy",
+      "date": "2026-01-08"
+    },
+    "world-bank-growth-forecast-jan-2026": {
+      "topic": "economic forecast",
+      "date": "2026-01-22"
+    },
+    "eacop-79-percent-jan-2026": {
+      "topic": "infrastructure",
+      "date": "2026-01-20"
+    },
+    "nmb-bank-most-valuable-jan-2026": {
+      "topic": "stock market",
+      "date": "2026-01-16"
+    },
+    "tanzania-investment-11b-jan-2026": {
+      "topic": "investment",
+      "date": "2026-01-18"
+    }
+  },
+  "rejectedForStaleness": [
+    {
+      "headline": "Non-Citizen Business Restrictions Published",
+      "sourceUrl": "https://www.dentons.com/en/insights/alerts/2025/july/29/tanzania-issues-the-business-licensing-prohibition-of-business-activities-for-non-citizens",
+      "datePublished": "2025-07-29",
+      "ageInDays": 178,
+      "reason": "Source article older than 7 days - policy from July 2025"
+    }
+  ]
+}

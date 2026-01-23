@@ -1,0 +1,165 @@
+{
+  "name": "Tanzania Business Journal",
+  "description": "News sources for Tanzania business, investment, and fundraising coverage",
+  "lastUpdated": "2026-01-22",
+  "sources": {
+    "tier1": {
+      "description": "Primary sources - check first, most reliable for Tanzania-specific business news",
+      "sources": [
+        {
+          "name": "Daily News Tanzania",
+          "url": "https://dailynews.co.tz/category/business/",
+          "focus": ["general business", "government policy", "infrastructure"],
+          "scrapeSelector": "article",
+          "priority": 1
+        },
+        {
+          "name": "Business Insider Tanzania",
+          "url": "https://businessinsider.co.tz/",
+          "focus": ["business news", "corporate", "markets"],
+          "scrapeSelector": "article",
+          "priority": 1
+        },
+        {
+          "name": "The Citizen Tanzania",
+          "url": "https://thecitizen.co.tz/tanzania/business",
+          "focus": ["business", "economy", "markets"],
+          "scrapeSelector": "article",
+          "priority": 1
+        },
+        {
+          "name": "The Guardian Tanzania",
+          "url": "https://ippmedia.com/en/category/business",
+          "focus": ["business", "investment", "corporate"],
+          "scrapeSelector": "article",
+          "priority": 1
+        }
+      ]
+    },
+    "tier2": {
+      "description": "Secondary sources - excellent for startup/fintech/investment news",
+      "sources": [
+        {
+          "name": "Disrupt Africa",
+          "url": "https://disrupt-africa.com/",
+          "searchQuery": "Tanzania",
+          "focus": ["startups", "fundraising", "tech", "venture capital"],
+          "scrapeSelector": "article",
+          "priority": 2
+        },
+        {
+          "name": "TechCabal",
+          "url": "https://techcabal.com/",
+          "searchQuery": "Tanzania",
+          "focus": ["tech", "fintech", "startups"],
+          "scrapeSelector": "article",
+          "priority": 2
+        },
+        {
+          "name": "Fintech News Africa",
+          "url": "https://fintechnews.africa/",
+          "searchQuery": "Tanzania",
+          "focus": ["fintech", "mobile money", "digital banking"],
+          "scrapeSelector": "article",
+          "priority": 2
+        }
+      ]
+    },
+    "tier3": {
+      "description": "Tertiary sources - regional context and aggregated content",
+      "sources": [
+        {
+          "name": "The East African",
+          "url": "https://theeastafrican.co.ke/tea/business",
+          "searchQuery": "Tanzania",
+          "focus": ["regional business", "EAC trade", "cross-border"],
+          "scrapeSelector": "article",
+          "priority": 3
+        },
+        {
+          "name": "allAfrica",
+          "url": "https://allafrica.com/tanzania/business/",
+          "focus": ["aggregated news", "wire services"],
+          "scrapeSelector": "article",
+          "priority": 3
+        },
+        {
+          "name": "Reuters Africa",
+          "url": "https://www.reuters.com/world/africa/",
+          "searchQuery": "Tanzania",
+          "focus": ["international deals", "major announcements"],
+          "scrapeSelector": "article",
+          "priority": 3
+        }
+      ]
+    }
+  },
+  "searchQueries": [
+    "Tanzania business news",
+    "Tanzania investment",
+    "Tanzania startup funding",
+    "Tanzania fintech",
+    "Dar es Salaam business",
+    "Tanzania acquisition",
+    "Tanzania IPO",
+    "Tanzania banking",
+    "Tanzania infrastructure project",
+    "Tanzania port",
+    "TANESCO",
+    "Bank of Tanzania",
+    "TRA revenue",
+    "NMB Bank Tanzania",
+    "CRDB Bank Tanzania",
+    "Vodacom Tanzania",
+    "Airtel Tanzania"
+  ],
+  "categories": {
+    "topStories": {
+      "description": "Major news: policy changes, large deals, significant corporate announcements",
+      "minStories": 3,
+      "maxStories": 5,
+      "criteria": [
+        "Deal value > $5M",
+        "Government policy with business impact",
+        "Major corporate announcement",
+        "Market-moving news"
+      ]
+    },
+    "dealsInvestment": {
+      "description": "Funding rounds, M&A, partnerships, JVs",
+      "minStories": 2,
+      "maxStories": 4,
+      "criteria": [
+        "Fundraising announcement",
+        "Merger or acquisition",
+        "Strategic partnership",
+        "Joint venture",
+        "New market entry"
+      ]
+    },
+    "inBrief": {
+      "description": "Quick hits - smaller news, appointments, product launches",
+      "minStories": 4,
+      "maxStories": 8,
+      "criteria": [
+        "New product/service launch",
+        "Executive appointment",
+        "Branch/facility opening",
+        "Minor policy update",
+        "Earnings/results summary"
+      ]
+    }
+  },
+  "excludePatterns": [
+    "obituary",
+    "opinion",
+    "editorial",
+    "sports",
+    "entertainment",
+    "celebrity"
+  ],
+  "dateRange": {
+    "lookbackDays": 7,
+    "description": "Search for news from the past week"
+  }
+}

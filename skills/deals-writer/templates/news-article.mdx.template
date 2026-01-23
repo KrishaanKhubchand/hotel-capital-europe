@@ -1,0 +1,31 @@
+---
+slug: {{SLUG}}
+headline: {{HEADLINE}}
+deck: {{DECK}}
+category: {{CATEGORY}}
+type: News
+date: {{DATE}}
+author:
+  name: TBJ Newsroom
+  role: Staff
+  email: newsroom@tanzaniabusinessjournal.com
+readTime: 2 min read
+isPremium: false
+sourceUrl: {{SOURCE_URL}}
+---
+
+{{LEAD_PARAGRAPH}}
+
+## Key Points
+
+- {{POINT_1}}
+- {{POINT_2}}
+- {{POINT_3}}
+
+## Background
+
+{{BACKGROUND_PARAGRAPH}}
+
+## What This Means
+
+{{IMPACT_PARAGRAPH}}

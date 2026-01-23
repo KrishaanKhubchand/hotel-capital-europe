@@ -1,0 +1,199 @@
+name: Content Pipeline
+
+on:
+  schedule:
+    # Run twice daily: 6am and 6pm UTC (9am and 9pm EAT)
+    - cron: '0 6,18 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Research mode'
+        required: false
+        default: 'mixed'
+        type: choice
+        options:
+          - mixed
+          - deals
+          - news
+      skip_research:
+        description: 'Skip research phase (use existing research file)'
+        required: false
+        default: 'false'
+        type: boolean
+      skip_publish:
+        description: 'Skip publish phase (keep articles as drafts)'
+        required: false
+        default: 'false'
+        type: boolean
+      dry_run:
+        description: 'Dry run (no file changes)'
+        required: false
+        default: 'false'
+        type: boolean
+
+env:
+  NODE_VERSION: '20'
+  PNPM_VERSION: '9'
+
+jobs:
+  deals-pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: ${{ env.PNPM_VERSION }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'pnpm'
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Create output directories
+        run: |
+          mkdir -p _output/research
+          mkdir -p _output/drafts/articles
+          mkdir -p _output/drafts/published
+          mkdir -p _output/state
+
+      - name: Initialize state file if missing
+        run: |
+          if [ ! -f _output/state/deals-pipeline.json ]; then
+            echo '{"lastResearchRun":null,"lastResearchMode":"mixed","lastWriteRun":null,"lastPublishRun":null,"publishedSlugs":[],"pendingDrafts":[],"fingerprints":{},"newsFingerprints":{},"rejectedForStaleness":[]}' > _output/state/deals-pipeline.json
+          fi
+
+      # Phase 1: Research
+      - name: Run Content Research
+        if: ${{ github.event.inputs.skip_research != 'true' }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+          RESEARCH_MODE: ${{ github.event.inputs.mode || 'mixed' }}
+        run: |
+          echo "Running research in $RESEARCH_MODE mode..."
+          # Claude Code would execute /deals-research --mode $RESEARCH_MODE here
+          # npx claude-code --skill deals-research --mode $RESEARCH_MODE
+          # or a custom script that wraps the Claude API
+
+          # Placeholder: Check if research file exists from manual run
+          RESEARCH_FILE="_output/research/$(date +%Y-%m-%d)-$RESEARCH_MODE.json"
+          if [ -f "$RESEARCH_FILE" ]; then
+            echo "Research file exists: $RESEARCH_FILE"
+          else
+            echo "No research file found. In production, Claude Code would generate this."
+            # Create placeholder for demo
+            echo '{"date":"'$(date +%Y-%m-%d)'","mode":"'$RESEARCH_MODE'","deals":[],"news":[]}' > "$RESEARCH_FILE"
+          fi
+
+      # Phase 2: Write Articles
+      - name: Run Deals Writer
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          echo "Running deals writer..."
+          # Claude Code would execute /deals-writer here
+          # npx claude-code --skill deals-writer
+
+          # List any generated drafts
+          echo "Checking for draft articles..."
+          ls -la _output/drafts/articles/ 2>/dev/null || echo "No drafts found"
+
+      # Phase 3: Publish
+      - name: Run Article Publisher
+        if: ${{ github.event.inputs.skip_publish != 'true' && github.event.inputs.dry_run != 'true' }}
+        run: |
+          echo "Running article publisher..."
+          # Claude Code would execute /article-publisher here
+          # npx claude-code --skill article-publisher
+
+          # Check for any MDX files to publish
+          DRAFT_COUNT=$(find _output/drafts/articles -name "*.mdx" 2>/dev/null | wc -l)
+          echo "Found $DRAFT_COUNT draft articles"
+
+          if [ "$DRAFT_COUNT" -gt 0 ]; then
+            # Move drafts to content directory based on category
+            for file in _output/drafts/articles/*.mdx; do
+              if [ -f "$file" ]; then
+                FILENAME=$(basename "$file")
+                # Extract category from frontmatter (default to deals if not found)
+                CATEGORY=$(grep -m1 "^category:" "$file" | sed 's/category: *//' | tr -d '\r')
+                if [ -z "$CATEGORY" ]; then
+                  CATEGORY="deals"
+                fi
+                echo "Publishing $FILENAME to category: $CATEGORY"
+                mkdir -p "content/articles/$CATEGORY"
+                cp "$file" "content/articles/$CATEGORY/$FILENAME"
+                mv "$file" "_output/drafts/published/$FILENAME"
+                echo "Published: $FILENAME -> content/articles/$CATEGORY/"
+              fi
+            done
+          fi
+
+      # Build to verify content
+      - name: Build site
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: pnpm build
+
+      # Commit and push changes
+      - name: Commit changes
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          # Add all relevant changes
+          git add content/articles/
+          git add _output/state/
+          git add _output/research/
+          git add _output/drafts/published/
+
+          # Check if there are changes to commit
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+          else
+            ARTICLE_COUNT=$(git diff --staged --name-only | grep "content/articles" | wc -l)
+            git commit -m "$(cat <<'EOF'
+          Auto-publish: $ARTICLE_COUNT deal articles
+
+          Pipeline run: $(date -u +%Y-%m-%dT%H:%M:%SZ)
+
+          Co-Authored-By: Claude <noreply@anthropic.com>
+          EOF
+          )"
+            git push
+          fi
+
+      - name: Summary
+        run: |
+          echo "## Content Pipeline Summary" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "- **Run time**: $(date -u +%Y-%m-%dT%H:%M:%SZ)" >> $GITHUB_STEP_SUMMARY
+          echo "- **Mode**: ${{ github.event.inputs.mode || 'mixed' }}" >> $GITHUB_STEP_SUMMARY
+          echo "- **Skip research**: ${{ github.event.inputs.skip_research || 'false' }}" >> $GITHUB_STEP_SUMMARY
+          echo "- **Skip publish**: ${{ github.event.inputs.skip_publish || 'false' }}" >> $GITHUB_STEP_SUMMARY
+          echo "- **Dry run**: ${{ github.event.inputs.dry_run || 'false' }}" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+
+          # Count published articles by category
+          echo "### Articles by Category" >> $GITHUB_STEP_SUMMARY
+          for dir in content/articles/*/; do
+            if [ -d "$dir" ]; then
+              CATEGORY=$(basename "$dir")
+              COUNT=$(find "$dir" -name "*.mdx" 2>/dev/null | wc -l)
+              echo "- **$CATEGORY**: $COUNT articles" >> $GITHUB_STEP_SUMMARY
+            fi
+          done

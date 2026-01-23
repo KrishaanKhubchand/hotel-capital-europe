@@ -1,0 +1,3 @@
+# Output directory for Tanzania Business Journal newsletters
+# research/ - Raw research JSON files
+# newsletters/ - Generated newsletter files (MD and HTML)

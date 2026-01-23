@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Tanzania Business Journal - {{DATE}}</title>
+  <!--[if mso]>
+  <noscript>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+  </noscript>
+  <![endif]-->
+  <style>
+    /* Reset */
+    body, table, td, p, a, li { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { -ms-interpolation-mode: bicubic; border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+    body { margin: 0; padding: 0; width: 100%; height: 100%; }
+
+    /* Fonts */
+    @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Inter:wght@400;500;600&display=swap');
+
+    /* Base Styles */
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: #faf9f7;
+      color: #1a1a1a;
+      line-height: 1.6;
+    }
+
+    .email-wrapper {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #faf9f7;
+    }
+
+    .email-content {
+      padding: 32px 24px;
+    }
+
+    /* Masthead */
+    .masthead {
+      text-align: center;
+      padding: 24px 0 16px 0;
+      border-bottom: 3px solid #1a1a1a;
+    }
+
+    .masthead h1 {
+      font-family: 'Crimson Text', Georgia, 'Times New Roman', serif;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin: 0 0 8px 0;
+      color: #1a1a1a;
+    }
+
+    .masthead .tagline {
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      color: #4a4a4a;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    /* Section Divider */
+    .divider {
+      border: none;
+      border-top: 2px solid #e8e4df;
+      margin: 28px 0;
+    }
+
+    .divider-heavy {
+      border-top: 3px solid #1a1a1a;
+    }
+
+    /* Section Headers */
+    .section-header {
+      font-family: 'Crimson Text', Georgia, serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: #1a1a1a;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin: 0 0 20px 0;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #c9a227;
+      display: inline-block;
+    }
+
+    /* Story Blocks */
+    .story {
+      margin-bottom: 24px;
+    }
+
+    .story-number {
+      font-family: 'Crimson Text', Georgia, serif;
+      font-size: 14px;
+      font-weight: 600;
+      color: #c9a227;
+      margin-right: 8px;
+    }
+
+    .story-headline {
+      font-family: 'Crimson Text', Georgia, serif;
+      font-size: 17px;
+      font-weight: 600;
+      color: #1a1a1a;
+      line-height: 1.4;
+      margin: 0 0 12px 0;
+    }
+
+    .story-headline a {
+      color: #1a1a1a;
+      text-decoration: none;
+    }
+
+    .story-headline a:hover {
+      color: #0d6e6e;
+    }
+
+    /* Bullet Points */
+    .bullets {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 0 0;
+    }
+
+    .bullets li {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      color: #4a4a4a;
+      padding-left: 20px;
+      margin-bottom: 6px;
+      position: relative;
+      line-height: 1.5;
+    }
+
+    .bullets li::before {
+      content: "•";
+      color: #c9a227;
+      font-weight: bold;
+      position: absolute;
+      left: 0;
+    }
+
+    /* Deals Section */
+    .deal {
+      margin-bottom: 24px;
+      padding: 16px;
+      background-color: #f5f3ef;
+      border-left: 3px solid #0d6e6e;
+    }
+
+    .deal-headline {
+      font-family: 'Crimson Text', Georgia, serif;
+      font-size: 16px;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin: 0 0 10px 0;
+    }
+
+    .deal-headline a {
+      color: #1a1a1a;
+      text-decoration: none;
+    }
+
+    .deal-headline a:hover {
+      color: #0d6e6e;
+    }
+
+    /* In Brief Section */
+    .brief-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .brief-list li {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      color: #4a4a4a;
+      padding: 10px 0;
+      border-bottom: 1px solid #e8e4df;
+      line-height: 1.5;
+    }
+
+    .brief-list li:last-child {
+      border-bottom: none;
+    }
+
+    .brief-company {
+      font-weight: 600;
+      color: #1a1a1a;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 24px 0;
+      margin-top: 32px;
+      border-top: 2px solid #e8e4df;
+    }
+
+    .footer p {
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      color: #666;
+      margin: 4px 0;
+      line-height: 1.6;
+    }
+
+    .footer a {
+      color: #0d6e6e;
+      text-decoration: none;
+    }
+
+    /* Mobile Responsive */
+    @media screen and (max-width: 480px) {
+      .email-content {
+        padding: 20px 16px;
+      }
+
+      .masthead h1 {
+        font-size: 24px;
+      }
+
+      .section-header {
+        font-size: 16px;
+      }
+
+      .story-headline {
+        font-size: 16px;
+      }
+
+      .bullets li,
+      .brief-list li {
+        font-size: 13px;
+      }
+
+      .deal {
+        padding: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="email-wrapper">
+    <div class="email-content">
+
+      <!-- Masthead -->
+      <div class="masthead">
+        <h1>TANZANIA BUSINESS JOURNAL</h1>
+        <div class="tagline">Weekly Round-Up • {{DATE}}</div>
+      </div>
+
+      <hr class="divider">
+
+      <!-- TOP STORIES -->
+      <h2 class="section-header">Top Stories</h2>
+
+      {{#TOP_STORIES}}
+      <div class="story">
+        <h3 class="story-headline">
+          <span class="story-number">{{INDEX}}.</span> <a href="{{URL}}">{{HEADLINE}}</a>
+        </h3>
+        <ul class="bullets">
+          <li>{{BULLET_1}}</li>
+          <li>{{BULLET_2}}</li>
+          <li>{{BULLET_3}}</li>
+        </ul>
+      </div>
+      {{/TOP_STORIES}}
+
+      <hr class="divider">
+
+      <!-- DEALS & INVESTMENT -->
+      <h2 class="section-header">Deals & Investment</h2>
+
+      {{#DEALS}}
+      <div class="deal">
+        <h3 class="deal-headline"><a href="{{URL}}">{{HEADLINE}}</a></h3>
+        <ul class="bullets">
+          <li>{{BULLET_1}}</li>
+          <li>{{BULLET_2}}</li>
+          <li>{{BULLET_3}}</li>
+        </ul>
+      </div>
+      {{/DEALS}}
+
+      <hr class="divider">
+
+      <!-- IN BRIEF -->
+      <h2 class="section-header">In Brief</h2>
+
+      <ul class="brief-list">
+        {{#IN_BRIEF}}
+        <li><span class="brief-company">{{COMPANY}}</span> {{BRIEF}}</li>
+        {{/IN_BRIEF}}
+      </ul>
+
+      <!-- Footer -->
+      <div class="footer">
+        <p><strong>Tanzania Business Journal</strong></p>
+        <p>A weekly round-up of business news, deals, and announcements from Tanzania.</p>
+        <p>Published every Friday.</p>
+        <p style="margin-top: 12px;">Have a tip? <a href="mailto:tips@example.com">Reply to this email</a>.</p>
+        <p style="margin-top: 16px; color: #999;"><a href="{{UNSUBSCRIBE_URL}}">Unsubscribe</a> | <a href="{{WEB_VERSION_URL}}">View in browser</a></p>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>

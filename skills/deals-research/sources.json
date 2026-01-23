@@ -1,0 +1,371 @@
+{
+  "name": "Tanzania Business Journal - Deals Research",
+  "description": "Sources for discovering Tanzania business deals, fundraising, and M&A",
+  "lastUpdated": "2026-01-23",
+  "sources": {
+    "tier1": {
+      "description": "Primary deal sources - check first, highest signal for Tanzania deals",
+      "sources": [
+        {
+          "name": "Disrupt Africa",
+          "url": "https://disrupt-africa.com/",
+          "searchUrl": "https://disrupt-africa.com/?s=Tanzania",
+          "focus": ["startup funding", "venture capital", "tech deals"],
+          "dealTypes": ["fundraising", "acquisition"],
+          "priority": 1,
+          "reliability": "high",
+          "notes": "Best source for African startup funding news"
+        },
+        {
+          "name": "TechCabal",
+          "url": "https://techcabal.com/",
+          "searchUrl": "https://techcabal.com/?s=Tanzania",
+          "focus": ["tech startups", "fintech", "funding rounds"],
+          "dealTypes": ["fundraising", "partnership"],
+          "priority": 1,
+          "reliability": "high",
+          "notes": "Strong on fintech and tech deals"
+        },
+        {
+          "name": "The Citizen Tanzania Business",
+          "url": "https://thecitizen.co.tz/tanzania/business",
+          "focus": ["local business", "corporate news", "government deals"],
+          "dealTypes": ["acquisition", "partnership", "joint-venture"],
+          "priority": 1,
+          "reliability": "high",
+          "notes": "Best for local corporate deals"
+        },
+        {
+          "name": "Business Insider Tanzania",
+          "url": "https://businessinsider.co.tz/",
+          "focus": ["business news", "investment", "deals"],
+          "dealTypes": ["fundraising", "acquisition", "partnership"],
+          "priority": 1,
+          "reliability": "high",
+          "notes": "Comprehensive local business coverage"
+        }
+      ]
+    },
+    "tier2": {
+      "description": "Secondary sources - good for regional and specialized deals",
+      "sources": [
+        {
+          "name": "Tanzania Invest",
+          "url": "https://www.tanzaniainvest.com/",
+          "focus": ["FDI", "government partnerships", "infrastructure"],
+          "dealTypes": ["partnership", "joint-venture", "grant"],
+          "priority": 2,
+          "reliability": "medium",
+          "notes": "Strong on FDI and government-backed deals"
+        },
+        {
+          "name": "East African Business Week",
+          "url": "https://www.busiweek.com/",
+          "searchUrl": "https://www.busiweek.com/?s=Tanzania",
+          "focus": ["regional deals", "cross-border investment"],
+          "dealTypes": ["fundraising", "acquisition", "partnership"],
+          "priority": 2,
+          "reliability": "medium",
+          "notes": "Good for regional context"
+        },
+        {
+          "name": "Daily News Tanzania",
+          "url": "https://dailynews.co.tz/category/business/",
+          "focus": ["corporate announcements", "government deals"],
+          "dealTypes": ["partnership", "joint-venture"],
+          "priority": 2,
+          "reliability": "medium",
+          "notes": "Official announcements and government deals"
+        },
+        {
+          "name": "IPP Media / The Guardian",
+          "url": "https://ippmedia.com/en/category/business",
+          "focus": ["business news", "corporate"],
+          "dealTypes": ["acquisition", "partnership"],
+          "priority": 2,
+          "reliability": "medium",
+          "notes": "Alternative local coverage"
+        }
+      ]
+    },
+    "tier3": {
+      "description": "Tertiary sources - international and aggregated coverage",
+      "sources": [
+        {
+          "name": "Reuters Africa",
+          "url": "https://www.reuters.com/world/africa/",
+          "searchQuery": "Tanzania deal OR Tanzania acquisition OR Tanzania funding",
+          "focus": ["major deals", "international investment"],
+          "dealTypes": ["acquisition", "ipo", "fundraising"],
+          "priority": 3,
+          "reliability": "high",
+          "notes": "Only major international deals"
+        },
+        {
+          "name": "Bloomberg Africa",
+          "url": "https://www.bloomberg.com/africa",
+          "searchQuery": "Tanzania",
+          "focus": ["markets", "major corporate deals"],
+          "dealTypes": ["acquisition", "ipo"],
+          "priority": 3,
+          "reliability": "high",
+          "notes": "High threshold, only significant deals"
+        },
+        {
+          "name": "The East African",
+          "url": "https://theeastafrican.co.ke/tea/business",
+          "searchQuery": "Tanzania",
+          "focus": ["regional business", "cross-border"],
+          "dealTypes": ["partnership", "joint-venture"],
+          "priority": 3,
+          "reliability": "medium",
+          "notes": "Regional context and cross-border deals"
+        },
+        {
+          "name": "allAfrica Tanzania Business",
+          "url": "https://allafrica.com/tanzania/business/",
+          "focus": ["aggregated news", "wire services"],
+          "dealTypes": ["all"],
+          "priority": 3,
+          "reliability": "medium",
+          "notes": "Aggregator - check original source"
+        }
+      ]
+    }
+  },
+  "searchQueries": {
+    "primary": [
+      "Tanzania startup funding 2026",
+      "Tanzania acquisition deal",
+      "Tanzania investment partnership",
+      "East Africa venture capital Tanzania",
+      "Dar es Salaam fintech funding"
+    ],
+    "secondary": [
+      "Tanzania M&A announcement",
+      "Tanzania joint venture agreement",
+      "Tanzania IPO listing",
+      "Tanzania private equity deal",
+      "Tanzania Series A funding",
+      "Tanzania seed funding startup"
+    ],
+    "sectorSpecific": {
+      "fintech": ["Tanzania fintech funding", "Tanzania mobile money deal"],
+      "agritech": ["Tanzania agritech investment", "Tanzania agriculture funding"],
+      "healthtech": ["Tanzania healthtech funding", "Tanzania healthcare investment"],
+      "energy": ["Tanzania solar funding", "Tanzania power investment"],
+      "infrastructure": ["Tanzania infrastructure deal", "Tanzania construction investment"]
+    }
+  },
+  "dealTypes": {
+    "fundraising": {
+      "keywords": ["raises", "funding", "Series", "seed", "investment round", "capital"],
+      "minAmount": 100000
+    },
+    "acquisition": {
+      "keywords": ["acquires", "acquisition", "buys", "purchased", "takeover"],
+      "minAmount": 500000
+    },
+    "partnership": {
+      "keywords": ["partners", "partnership", "collaboration", "alliance", "agreement"],
+      "requiresBothParties": true
+    },
+    "joint-venture": {
+      "keywords": ["joint venture", "JV", "forms venture", "new entity"],
+      "requiresBothParties": true
+    },
+    "ipo": {
+      "keywords": ["IPO", "listing", "public offering", "stock exchange"],
+      "minAmount": 1000000
+    },
+    "grant": {
+      "keywords": ["grant", "awarded", "funding from", "development finance"],
+      "minAmount": 1000000
+    }
+  },
+  "excludePatterns": [
+    "opinion",
+    "editorial",
+    "analysis",
+    "commentary",
+    "rumor",
+    "speculation",
+    "may raise",
+    "considering",
+    "exploring",
+    "plans to"
+  ],
+  "currencyConversion": {
+    "TZS": 0.00038,
+    "KES": 0.0077,
+    "EUR": 1.08,
+    "GBP": 1.26
+  },
+  "dateRange": {
+    "defaultLookbackHours": 48,
+    "maxLookbackDays": 7,
+    "description": "Search for deals from recent period"
+  },
+  "freshness": {
+    "maxSourceAgeDays": 7,
+    "penaltyThresholdDays": 3,
+    "staleSourcePenalty": -2,
+    "rejectIfUnparseable": false,
+    "description": "Reject source articles older than 7 days. Apply -2 penalty for 3-7 day old articles."
+  },
+  "newsSources": {
+    "local": {
+      "description": "Primary Tanzania news outlets",
+      "sources": [
+        {
+          "name": "The Citizen Tanzania",
+          "url": "https://thecitizen.co.tz/tanzania/business",
+          "focus": ["business", "economy", "corporate"],
+          "reliability": "high"
+        },
+        {
+          "name": "Business Insider Tanzania",
+          "url": "https://businessinsider.co.tz/",
+          "focus": ["business news", "markets", "corporate"],
+          "reliability": "high"
+        },
+        {
+          "name": "Daily News Tanzania",
+          "url": "https://dailynews.co.tz/category/business/",
+          "focus": ["government", "policy", "infrastructure"],
+          "reliability": "high"
+        },
+        {
+          "name": "The Guardian Tanzania (IPP Media)",
+          "url": "https://ippmedia.com/en/category/business",
+          "focus": ["business", "investment"],
+          "reliability": "medium"
+        },
+        {
+          "name": "Mwananchi",
+          "url": "https://mwananchi.co.tz/mw/habari/biashara",
+          "focus": ["local business", "Swahili news"],
+          "reliability": "medium"
+        }
+      ]
+    },
+    "government": {
+      "description": "Official government and regulatory sources",
+      "sources": [
+        {
+          "name": "Bank of Tanzania",
+          "url": "https://www.bot.go.tz/",
+          "focus": ["monetary policy", "banking regulation", "economic data"],
+          "reliability": "high"
+        },
+        {
+          "name": "Tanzania Revenue Authority",
+          "url": "https://www.tra.go.tz/",
+          "focus": ["tax policy", "revenue", "trade"],
+          "reliability": "high"
+        },
+        {
+          "name": "Tanzania Investment Centre",
+          "url": "https://www.tic.go.tz/",
+          "focus": ["FDI", "investment incentives", "projects"],
+          "reliability": "high"
+        },
+        {
+          "name": "Ministry of Finance",
+          "url": "https://www.mof.go.tz/",
+          "focus": ["budget", "fiscal policy", "economic outlook"],
+          "reliability": "high"
+        }
+      ]
+    },
+    "regional": {
+      "description": "East African and pan-African sources",
+      "sources": [
+        {
+          "name": "The East African",
+          "url": "https://theeastafrican.co.ke/tea/business",
+          "focus": ["regional business", "EAC trade"],
+          "reliability": "medium"
+        },
+        {
+          "name": "allAfrica Tanzania",
+          "url": "https://allafrica.com/tanzania/business/",
+          "focus": ["aggregated news"],
+          "reliability": "medium"
+        }
+      ]
+    },
+    "sector": {
+      "description": "Sector-specific sources",
+      "sources": [
+        {
+          "name": "Fintech News Africa",
+          "url": "https://fintechnews.africa/",
+          "searchQuery": "Tanzania",
+          "focus": ["fintech", "mobile money", "digital banking"]
+        },
+        {
+          "name": "Energy Capital & Power",
+          "url": "https://energycapitalpower.com/",
+          "searchQuery": "Tanzania",
+          "focus": ["energy", "mining", "oil & gas"]
+        },
+        {
+          "name": "Mining Weekly",
+          "url": "https://miningweekly.com/",
+          "searchQuery": "Tanzania",
+          "focus": ["mining", "minerals", "resources"]
+        }
+      ]
+    }
+  },
+  "newsQueries": {
+    "primary": [
+      "Tanzania business news {MONTH} {YEAR}",
+      "Bank of Tanzania announcement",
+      "Tanzania corporate results earnings",
+      "Tanzania infrastructure project",
+      "Tanzania regulation policy"
+    ],
+    "secondary": [
+      "Tanzania trade export import",
+      "Tanzania mining sector news",
+      "TANESCO Tanzania power",
+      "Tanzania tourism investment",
+      "Tanzania manufacturing industry"
+    ],
+    "companyWatch": [
+      "NMB Bank Tanzania",
+      "CRDB Bank Tanzania",
+      "Vodacom Tanzania",
+      "Airtel Tanzania",
+      "Tanzania Breweries",
+      "TANESCO",
+      "Tanzania Ports Authority"
+    ]
+  },
+  "newsTypes": {
+    "policy": {
+      "keywords": ["announces", "regulation", "policy", "guideline", "directive"],
+      "sources": ["Bank of Tanzania", "TRA", "government"],
+      "category": "regulation"
+    },
+    "earnings": {
+      "keywords": ["profit", "revenue", "earnings", "results", "quarterly", "annual"],
+      "timeSensitive": true,
+      "category": "fintech"
+    },
+    "corporate": {
+      "keywords": ["appoints", "launches", "expands", "opens", "partnership"],
+      "category": "deals"
+    },
+    "infrastructure": {
+      "keywords": ["project", "construction", "road", "port", "rail", "power"],
+      "category": "infrastructure"
+    },
+    "trade": {
+      "keywords": ["export", "import", "trade", "customs", "tariff"],
+      "category": "regulation"
+    }
+  }
+}
