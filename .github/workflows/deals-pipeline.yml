@@ -2,8 +2,8 @@ name: Content Pipeline
 
 on:
   schedule:
-    # Run twice daily: 6am and 6pm UTC (9am and 9pm EAT)
-    - cron: '0 6,18 * * *'
+    # Run daily at 5am UTC (8am Tanzania/EAT)
+    - cron: '0 5 * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -69,6 +69,7 @@ jobs:
           mkdir -p _output/drafts/articles
           mkdir -p _output/drafts/published
           mkdir -p _output/state
+          mkdir -p public/images/articles
 
       - name: Initialize state file if missing
         run: |
@@ -76,72 +77,29 @@ jobs:
             echo '{"lastResearchRun":null,"lastResearchMode":"mixed","lastWriteRun":null,"lastPublishRun":null,"publishedSlugs":[],"pendingDrafts":[],"fingerprints":{},"newsFingerprints":{},"rejectedForStaleness":[]}' > _output/state/deals-pipeline.json
           fi
 
-      # Phase 1: Research
-      - name: Run Content Research
-        if: ${{ github.event.inputs.skip_research != 'true' }}
+      - name: Run Content Pipeline
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
-          RESEARCH_MODE: ${{ github.event.inputs.mode || 'mixed' }}
+          BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
         run: |
-          echo "Running research in $RESEARCH_MODE mode..."
-          # Claude Code would execute /deals-research --mode $RESEARCH_MODE here
-          # npx claude-code --skill deals-research --mode $RESEARCH_MODE
-          # or a custom script that wraps the Claude API
+          # Build arguments
+          ARGS="${{ github.event.inputs.mode || 'mixed' }}"
 
-          # Placeholder: Check if research file exists from manual run
-          RESEARCH_FILE="_output/research/$(date +%Y-%m-%d)-$RESEARCH_MODE.json"
-          if [ -f "$RESEARCH_FILE" ]; then
-            echo "Research file exists: $RESEARCH_FILE"
-          else
-            echo "No research file found. In production, Claude Code would generate this."
-            # Create placeholder for demo
-            echo '{"date":"'$(date +%Y-%m-%d)'","mode":"'$RESEARCH_MODE'","deals":[],"news":[]}' > "$RESEARCH_FILE"
+          if [ "${{ github.event.inputs.skip_research }}" = "true" ]; then
+            ARGS="$ARGS --skip-research"
           fi
 
-      # Phase 2: Write Articles
-      - name: Run Deals Writer
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: |
-          echo "Running deals writer..."
-          # Claude Code would execute /deals-writer here
-          # npx claude-code --skill deals-writer
-
-          # List any generated drafts
-          echo "Checking for draft articles..."
-          ls -la _output/drafts/articles/ 2>/dev/null || echo "No drafts found"
-
-      # Phase 3: Publish
-      - name: Run Article Publisher
-        if: ${{ github.event.inputs.skip_publish != 'true' && github.event.inputs.dry_run != 'true' }}
-        run: |
-          echo "Running article publisher..."
-          # Claude Code would execute /article-publisher here
-          # npx claude-code --skill article-publisher
-
-          # Check for any MDX files to publish
-          DRAFT_COUNT=$(find _output/drafts/articles -name "*.mdx" 2>/dev/null | wc -l)
-          echo "Found $DRAFT_COUNT draft articles"
-
-          if [ "$DRAFT_COUNT" -gt 0 ]; then
-            # Move drafts to content directory based on category
-            for file in _output/drafts/articles/*.mdx; do
-              if [ -f "$file" ]; then
-                FILENAME=$(basename "$file")
-                # Extract category from frontmatter (default to deals if not found)
-                CATEGORY=$(grep -m1 "^category:" "$file" | sed 's/category: *//' | tr -d '\r')
-                if [ -z "$CATEGORY" ]; then
-                  CATEGORY="deals"
-                fi
-                echo "Publishing $FILENAME to category: $CATEGORY"
-                mkdir -p "content/articles/$CATEGORY"
-                cp "$file" "content/articles/$CATEGORY/$FILENAME"
-                mv "$file" "_output/drafts/published/$FILENAME"
-                echo "Published: $FILENAME -> content/articles/$CATEGORY/"
-              fi
-            done
+          if [ "${{ github.event.inputs.skip_publish }}" = "true" ]; then
+            ARGS="$ARGS --skip-publish"
           fi
+
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+
+          echo "Running pipeline with: npx tsx scripts/run-pipeline.ts $ARGS"
+          npx tsx scripts/run-pipeline.ts $ARGS
 
       # Build to verify content
       - name: Build site
@@ -157,6 +115,7 @@ jobs:
 
           # Add all relevant changes
           git add content/articles/
+          git add public/images/articles/
           git add _output/state/
           git add _output/research/
           git add _output/drafts/published/
@@ -165,15 +124,16 @@ jobs:
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
-            ARTICLE_COUNT=$(git diff --staged --name-only | grep "content/articles" | wc -l)
-            git commit -m "$(cat <<'EOF'
-          Auto-publish: $ARTICLE_COUNT deal articles
+            ARTICLE_COUNT=$(git diff --staged --name-only | grep "content/articles" | wc -l || echo "0")
+            TIMESTAMP=$(date -u +%Y-%m-%dT%H:%M:%SZ)
 
-          Pipeline run: $(date -u +%Y-%m-%dT%H:%M:%SZ)
+            git commit -m "Auto-publish: ${ARTICLE_COUNT} articles
 
-          Co-Authored-By: Claude <noreply@anthropic.com>
-          EOF
-          )"
+Pipeline run: ${TIMESTAMP}
+Mode: ${{ github.event.inputs.mode || 'mixed' }}
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+
             git push
           fi
 

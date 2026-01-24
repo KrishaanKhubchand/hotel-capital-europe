@@ -6,9 +6,14 @@
     "build": "next build",
     "dev": "next dev --port 3006",
     "lint": "next lint",
-    "start": "next start"
+    "start": "next start",
+    "pipeline": "tsx scripts/run-pipeline.ts",
+    "pipeline:research": "tsx scripts/run-pipeline.ts --skill research",
+    "pipeline:write": "tsx scripts/run-pipeline.ts --skill write",
+    "pipeline:publish": "tsx scripts/run-pipeline.ts --skill publish"
   },
   "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.2.19",
     "@hookform/resolvers": "^3.10.0",
     "@radix-ui/react-accordion": "1.2.2",
     "@radix-ui/react-alert-dialog": "1.1.4",
@@ -42,6 +47,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "1.0.4",
+    "convex": "^1.31.6",
     "date-fns": "4.1.0",
     "embla-carousel-react": "8.5.1",
     "geist": "^1.3.1",
@@ -69,6 +75,7 @@
     "@types/react-dom": "^18",
     "postcss": "^8.5",
     "tailwindcss": "^4.1.9",
+    "tsx": "^4.21.0",
     "tw-animate-css": "1.3.3",
     "typescript": "^5"
   }
