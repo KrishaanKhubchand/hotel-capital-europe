@@ -3,6 +3,7 @@ import type { Metadata } from "next"
 import { Crimson_Text, Inter } from "next/font/google"
 import "./globals.css"
 import { DebugPanel } from "@/components/debug-panel"
+import { ConvexClientProvider } from "./ConvexClientProvider"
 
 const crimsonText = Crimson_Text({
   subsets: ["latin"],
@@ -32,8 +33,10 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${crimsonText.variable} ${inter.variable}`}>
       <body>
-        {children}
-        <DebugPanel />
+        <ConvexClientProvider>
+          {children}
+          <DebugPanel />
+        </ConvexClientProvider>
       </body>
     </html>
   )

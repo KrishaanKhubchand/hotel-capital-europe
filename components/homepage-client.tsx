@@ -3,6 +3,9 @@
 import { useState } from "react"
 import Link from "next/link"
 import Image from "next/image"
+import { useRouter } from "next/navigation"
+import { useMutation } from "convex/react"
+import { api } from "@/convex/_generated/api"
 
 const categories = [
   { id: "all", label: "All" },
@@ -55,6 +58,11 @@ function formatDate(dateString: string): string {
 export function HomepageClient({ mainStories, sidebarStories }: Props) {
   const [activeCategory, setActiveCategory] = useState("all")
   const [email, setEmail] = useState("")
+  const [isSubmitting, setIsSubmitting] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+
+  const router = useRouter()
+  const createSubscriber = useMutation(api.subscribers.createSubscriber)
 
   const today = new Date()
   const formattedDate = today.toLocaleDateString("en-US", {
@@ -68,6 +76,29 @@ export function HomepageClient({ mainStories, sidebarStories }: Props) {
     activeCategory === "all"
       ? mainStories
       : mainStories.filter((article) => article.category === activeCategory)
+
+  const handleSubscribe = async (e: React.FormEvent) => {
+    e.preventDefault()
+    setError(null)
+
+    // Basic email validation
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+    if (!emailRegex.test(email)) {
+      setError("Please enter a valid email address")
+      return
+    }
+
+    setIsSubmitting(true)
+
+    try {
+      const result = await createSubscriber({ email, source: "homepage" })
+      // Redirect to welcome page with email
+      router.push(`/welcome?email=${encodeURIComponent(email)}`)
+    } catch (err) {
+      setError("Something went wrong. Please try again.")
+      setIsSubmitting(false)
+    }
+  }
 
   return (
     <div className="min-h-screen bg-[#faf9f7]">
@@ -144,18 +175,27 @@ export function HomepageClient({ mainStories, sidebarStories }: Props) {
               </p>
 
               {/* Subscribe Form */}
-              <div className="flex flex-col sm:flex-row gap-3 max-w-md">
+              <form onSubmit={handleSubscribe} className="flex flex-col sm:flex-row gap-3 max-w-md">
                 <input
                   type="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Your email address"
-                  className="flex-1 px-4 py-3 rounded-lg border border-stone-300 bg-white text-stone-900 placeholder-stone-500 text-sm focus:outline-none focus:ring-2 focus:ring-stone-800 focus:border-transparent"
+                  disabled={isSubmitting}
+                  className="flex-1 px-4 py-3 rounded-lg border border-stone-300 bg-white text-stone-900 placeholder-stone-500 text-sm focus:outline-none focus:ring-2 focus:ring-stone-800 focus:border-transparent disabled:opacity-50 disabled:cursor-not-allowed"
                 />
-                <button className="px-6 py-3 bg-stone-800 text-white font-semibold rounded-lg hover:bg-stone-700 transition-colors text-sm whitespace-nowrap">
-                  Subscribe Free
+                <button
+                  type="submit"
+                  disabled={isSubmitting}
+                  className="px-6 py-3 bg-stone-800 text-white font-semibold rounded-lg hover:bg-stone-700 transition-colors text-sm whitespace-nowrap disabled:opacity-50 disabled:cursor-not-allowed"
+                >
+                  {isSubmitting ? "Subscribing..." : "Subscribe Free"}
                 </button>
-              </div>
+              </form>
+
+              {error && (
+                <p className="text-red-600 text-sm mt-2">{error}</p>
+              )}
 
               <p className="text-stone-500 text-xs mt-4">
                 Join business leaders across Tanzania and East Africa. Unsubscribe anytime.

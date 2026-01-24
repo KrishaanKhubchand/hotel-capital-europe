@@ -89,6 +89,30 @@ Validate and publish MDX drafts to the live content directory.
 
 ---
 
+### `/atlas-writer` - Atlas Entry Writer
+
+Generate SEO-optimized entries for the Tanzania Business Atlas knowledge base.
+
+**Trigger:** `/atlas-writer` or "create atlas entry"
+
+**Location:** `skills/atlas-writer/`
+
+**What it does:**
+1. Researches the target entity using web search
+2. Determines entry type (company, institution, sector, term)
+3. Writes content following the atlas style guide
+4. Outputs MDX file with proper frontmatter
+
+**Output:** `content/atlas/{type}/{slug}.mdx`
+
+**Entry Types:**
+- `company` - Private companies (NMB Bank, Vodacom Tanzania)
+- `institution` - Government bodies (Bank of Tanzania, TRA)
+- `sector` - Industry overviews (Gold Mining, Mobile Money)
+- `term` - Business concepts (Ujamaa, EAC Common Market)
+
+---
+
 ## Deals Pipeline (Automated)
 
 The deals coverage pipeline runs automatically via GitHub Actions:
@@ -106,27 +130,50 @@ The deals coverage pipeline runs automatically via GitHub Actions:
 
 ---
 
+## Planning & Notes
+
+These folders contain project planning documents. **Keep them committed to git.**
+
+| Folder | Purpose |
+|--------|---------|
+| `_initiatives/` | Standalone execution plans for each TBJ workstream (see `_initiatives/README.md`) |
+| `_docs/` | Personal notes and scratch files |
+
+---
+
 ## Project Structure
 
 ```
 tanzania-business-journal/
 ├── CLAUDE.md                 # This file
+├── _initiatives/             # Project planning docs (KEEP COMMITTED)
+├── _docs/                    # Notes and scratch files
 ├── app/                      # Next.js app directory
 │   ├── page.tsx              # Homepage
 │   ├── about/                # About page
 │   ├── article/              # Article pages (reads from Velite)
+│   ├── atlas/                # Atlas knowledge base
+│   │   ├── page.tsx          # Atlas index/browse page
+│   │   └── [...slug]/        # Individual atlas entries
+│   ├── category/             # Category pillar pages
+│   │   └── [slug]/           # Per-category landing pages
 │   ├── contribute/           # Contribute page
 │   ├── resources/            # Resources page
 │   ├── reports/              # Reports page
 │   └── timeline/             # Timeline page
 ├── content/                  # MDX content (Velite source)
-│   └── articles/
-│       ├── deals/            # Deal/fundraising articles
-│       ├── mining/
-│       ├── fintech/
-│       ├── infrastructure/
-│       ├── agriculture/
-│       └── regulation/
+│   ├── articles/
+│   │   ├── deals/            # Deal/fundraising articles
+│   │   ├── mining/
+│   │   ├── fintech/
+│   │   ├── infrastructure/
+│   │   ├── agriculture/
+│   │   └── regulation/
+│   └── atlas/                # Atlas knowledge base entries
+│       ├── companies/        # Company profiles
+│       ├── institutions/     # Government/regulatory bodies
+│       ├── sectors/          # Industry overviews
+│       └── terms/            # Business terminology
 ├── components/
 │   ├── mdx-content.tsx       # MDX renderer component
 │   └── article-with-paywall.tsx
@@ -144,8 +191,12 @@ tanzania-business-journal/
 │   │   ├── SKILL.md
 │   │   ├── STYLE_GUIDE.md
 │   │   └── templates/
-│   └── article-publisher/    # Publishing skill
-│       └── SKILL.md
+│   ├── article-publisher/    # Publishing skill
+│   │   └── SKILL.md
+│   └── atlas-writer/         # Atlas entry generation
+│       ├── SKILL.md
+│       ├── STYLE_GUIDE.md
+│       └── templates/
 ├── _output/
 │   ├── state/
 │   │   └── deals-pipeline.json  # Pipeline state
@@ -220,6 +271,30 @@ relatedSlugs: [slug-1, slug-2]
 - `energy` - Solar, utilities, oil & gas
 - `manufacturing` - Factory, production
 
+### Atlas Frontmatter Schema
+
+```yaml
+title: NMB Bank
+type: company  # company | institution | sector | term
+summary: Short description (max 300 chars)
+category: fintech  # Optional, from categories above
+lastUpdated: 2026-01-24
+relatedSlugs:
+  - institutions/bank-of-tanzania
+  - terms/m-pesa-tanzania
+image: /images/atlas/nmb-bank.jpg  # Optional
+imageAlt: "NMB Bank headquarters"   # Optional
+```
+
+### Atlas Routes
+
+- `/atlas` - Browse all atlas entries
+- `/atlas/companies/{slug}` - Company profiles
+- `/atlas/institutions/{slug}` - Institution profiles
+- `/atlas/sectors/{slug}` - Sector overviews
+- `/atlas/terms/{slug}` - Term definitions
+- `/category/{slug}` - Category pillar pages (aggregates articles + atlas)
+
 ---
 
 ## MCP Tools Available
@@ -254,6 +329,7 @@ Full style guides:
 | `/deals-research` | Find recent Tanzania business deals |
 | `/deals-writer` | Write articles from research |
 | `/article-publisher` | Publish draft articles to site |
+| `/atlas-writer` | Generate atlas knowledge base entries |
 
 ### Full Pipeline
 

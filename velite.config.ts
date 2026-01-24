@@ -1,5 +1,7 @@
 import { defineConfig, defineCollection, s } from 'velite'
 
+const categories = ['deals', 'mining', 'fintech', 'infrastructure', 'agriculture', 'regulation', 'tourism', 'energy', 'manufacturing'] as const
+
 const articles = defineCollection({
   name: 'Article',
   pattern: 'articles/**/*.mdx',
@@ -8,7 +10,7 @@ const articles = defineCollection({
       slug: s.slug('articles'),
       headline: s.string().max(120),
       deck: s.string().max(300),
-      category: s.enum(['deals', 'mining', 'fintech', 'infrastructure', 'agriculture', 'regulation', 'tourism', 'energy', 'manufacturing']),
+      category: s.enum(categories),
       type: s.enum(['News', 'Analysis', 'Exclusive', 'Report', 'Data', 'Opinion']),
       date: s.isodate(),
       author: s.object({
@@ -41,6 +43,30 @@ const articles = defineCollection({
     })),
 })
 
+const atlas = defineCollection({
+  name: 'AtlasEntry',
+  pattern: 'atlas/**/*.mdx',
+  schema: s
+    .object({
+      slug: s.path(),
+      title: s.string().max(100),
+      type: s.enum(['company', 'institution', 'sector', 'term']),
+      summary: s.string().max(300),
+      category: s.enum(categories).optional(),
+      relatedSlugs: s.array(s.string()).optional(),
+      lastUpdated: s.isodate(),
+      image: s.string().optional(),
+      imageAlt: s.string().optional(),
+      body: s.mdx(),
+    })
+    .transform((data) => ({
+      ...data,
+      // Remove the 'atlas/' prefix from the path for clean URLs
+      slug: data.slug.replace(/^atlas\//, ''),
+      permalink: `/atlas/${data.slug.replace(/^atlas\//, '')}`,
+    })),
+})
+
 export default defineConfig({
   root: 'content',
   output: {
@@ -50,7 +76,7 @@ export default defineConfig({
     name: '[name]-[hash:6].[ext]',
     clean: true,
   },
-  collections: { articles },
+  collections: { articles, atlas },
   mdx: {
     remarkPlugins: [],
     rehypePlugins: [],

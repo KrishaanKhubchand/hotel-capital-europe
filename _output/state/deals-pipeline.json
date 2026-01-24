@@ -18,7 +18,12 @@
     "tanzania-mining-local-content-20-categories",
     "tanzania-mining-hub-buzwagi-21-factories",
     "stanbic-crdb-sukuk-third-tranche",
-    "tanzania-private-sector-credit-43t"
+    "tanzania-private-sector-credit-43t",
+    "bot-islamic-banking-regulations-jan-2026",
+    "ntorya-gas-first-production-jan-2026",
+    "tanzania-us-graphite-partnership-jan-2026",
+    "afdb-climate-grant-24b-jan-2026",
+    "airtel-africa-tech-fellowship-500k"
   ],
   "fingerprints": {
     "tanesco-afd-solar-130m-eur": {
@@ -40,6 +45,16 @@
       "company": "tawa",
       "amount": 24000000,
       "type": "partnership"
+    },
+    "tanzania-us-graphite-partnership-jan-2026": {
+      "company": "stamico",
+      "amount": null,
+      "type": "partnership"
+    },
+    "airtel-africa-tech-fellowship-500k": {
+      "company": "airtel africa foundation",
+      "amount": 500000,
+      "type": "grant"
     }
   },
   "newsFingerprints": {
@@ -62,6 +77,18 @@
     "tanzania-investment-11b-jan-2026": {
       "topic": "investment",
       "date": "2026-01-18"
+    },
+    "bot-islamic-banking-regulations-jan-2026": {
+      "topic": "islamic banking regulation",
+      "date": "2026-01-20"
+    },
+    "ntorya-gas-first-production-jan-2026": {
+      "topic": "gas production",
+      "date": "2026-01-20"
+    },
+    "afdb-climate-grant-24b-jan-2026": {
+      "topic": "climate funding",
+      "date": "2026-01-15"
     }
   },
   "rejectedForStaleness": [
@@ -71,6 +98,20 @@
       "datePublished": "2025-07-29",
       "ageInDays": 178,
       "reason": "Source article older than 7 days - policy from July 2025"
+    },
+    {
+      "headline": "CRDB Al Barakah Sukuk Launch",
+      "sourceUrl": "https://www.tanzaniainvest.com/finance/capitalmarkets/crdb-al-barakah-sukuk-islamic-bond",
+      "datePublished": "2025-08-09",
+      "ageInDays": 168,
+      "reason": "Source article older than 7 days - Sukuk launched in August 2025"
+    },
+    {
+      "headline": "Indiana Resources Ntaka Hill Settlement Agreement",
+      "sourceUrl": "https://www.tanzaniainvest.com/mining/indiana-resources-ntaka-hill-nickel-settlement",
+      "datePublished": "2026-01-04",
+      "ageInDays": 20,
+      "reason": "Source article older than 7 days - settlement news from early January"
     }
   ]
 }
