@@ -1,7 +1,7 @@
 {
-  "lastResearchRun": "2026-01-23T18:30:00Z",
-  "lastResearchMode": "news",
-  "lastWriteRun": "2026-01-23T18:45:00Z",
+  "lastResearchRun": "2026-01-24T00:30:00Z",
+  "lastResearchMode": "mixed",
+  "lastWriteRun": "2026-01-24T20:20:00Z",
   "lastPublishRun": "2026-01-23T19:30:00Z",
   "publishedSlugs": [
     "tanesco-afd-solar-130m-eur",
@@ -14,7 +14,12 @@
     "eacop-79-percent-jan-2026",
     "nmb-bank-most-valuable-jan-2026"
   ],
-  "pendingDrafts": [],
+  "pendingDrafts": [
+    "tanzania-mining-local-content-20-categories",
+    "tanzania-mining-hub-buzwagi-21-factories",
+    "stanbic-crdb-sukuk-third-tranche",
+    "tanzania-private-sector-credit-43t"
+  ],
   "fingerprints": {
     "tanesco-afd-solar-130m-eur": {
       "company": "tanesco",

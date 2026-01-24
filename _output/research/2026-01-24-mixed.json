@@ -1,0 +1,204 @@
+{
+  "date": "2026-01-24",
+  "mode": "mixed",
+  "timeWindow": {
+    "from": "2026-01-23T18:30:00Z",
+    "to": "2026-01-24T00:30:00Z"
+  },
+  "searchesPerformed": [
+    "Tanzania startup funding 2026",
+    "Tanzania acquisition deal",
+    "Tanzania investment partnership",
+    "East Africa venture capital Tanzania",
+    "Dar es Salaam fintech funding",
+    "Tanzania business news January 2026",
+    "Bank of Tanzania announcement",
+    "Tanzania corporate results earnings",
+    "Tanzania infrastructure project",
+    "Tanzania M&A announcement",
+    "NMB Bank Tanzania CRDB Bank January 2026",
+    "Vodacom Tanzania Airtel Tanzania 2026",
+    "TANESCO Tanzania power project 2026",
+    "Tanzania mining news January 2026"
+  ],
+  "sourcesChecked": [
+    "Disrupt Africa",
+    "TechCabal",
+    "The Citizen Tanzania Business",
+    "Business Insider Tanzania",
+    "TanzaniaInvest",
+    "Xinhua News",
+    "The Chanzo",
+    "PR Urgent News"
+  ],
+  "dealsFound": 2,
+  "dealsAfterDedup": 1,
+  "newsFound": 10,
+  "newsAfterDedup": 5,
+  "rejectedForStaleness": [],
+  "deals": [
+    {
+      "type": "deal",
+      "headline": "Stanbic Bank Structures Third CRDB Sukuk to Expand Shariah-Compliant Investments",
+      "company": "Stanbic Bank, CRDB Bank",
+      "dealType": "partnership",
+      "amount": null,
+      "currency": null,
+      "investors": [],
+      "sector": "fintech",
+      "useOfFunds": "Enable CRDB to provide Shariah-compliant investment opportunities, expanding access for retail and institutional investors",
+      "source": "The Citizen",
+      "sourceUrl": "https://www.thecitizen.co.tz/tanzania/business/stanbic-bank-reinforces-capital-markets-with-sukuk-structuring-5335572",
+      "datePublished": "2026-01-23",
+      "location": "Dar es Salaam, Tanzania",
+      "keyFacts": [
+        "Stanbic served as Co-Lead Arranger for CRDB's Al Barakah Sukuk",
+        "Third tranche Stanbic has structured for CRDB",
+        "Part of broader capital markets strengthening initiative",
+        "Stanbic recently arranged CRDB's Samia Infrastructure Bond and Kijani/Green Bond",
+        "Also structured NMB Bank bond and People's Bank of Zanzibar syndicated loan"
+      ],
+      "score": 8
+    }
+  ],
+  "news": [
+    {
+      "type": "news",
+      "headline": "Tanzania Reserves 20 Mining Goods and Services for Local Companies",
+      "category": "regulation",
+      "storyType": "policy",
+      "source": "TanzaniaInvest / PR Urgent News",
+      "sourceUrl": "https://www.tanzaniainvest.com/mining/mining-local-content-regulations-goods-services-list-2026",
+      "datePublished": "2026-01-19",
+      "keyFacts": [
+        "20 mining goods and services reserved for 100% Tanzanian-owned companies",
+        "New amendments to 2018 Local Content Regulations",
+        "Announced January 5, 2026",
+        "Aims to transform mining from resource extraction to manufacturing hub",
+        "Policy affects all mining operations in Tanzania"
+      ],
+      "impactSummary": "Major policy shift requiring mining companies to source 20 categories of goods and services exclusively from fully Tanzanian-owned suppliers, driving local industrialization",
+      "relatedEntities": ["Ministry of Mining", "Mining companies operating in Tanzania"],
+      "numbers": {
+        "value": 20,
+        "unit": "categories",
+        "comparison": "reserved for local companies"
+      },
+      "score": 10
+    },
+    {
+      "type": "news",
+      "headline": "Tanzania Allocates 1,331 Acres for Mining Industry Hub with 21 Factories Planned",
+      "category": "infrastructure",
+      "storyType": "infrastructure",
+      "source": "PR Urgent News",
+      "sourceUrl": "https://www.prurgent.com/2026-01-19/pressrelease473588.htm",
+      "datePublished": "2026-01-19",
+      "keyFacts": [
+        "1,331-acre investment area at former Buzwagi gold mine site",
+        "6 factories already built",
+        "15 additional factories planned",
+        "Site designated for manufacturing industries supplying mining goods",
+        "Part of mining sector industrialization strategy"
+      ],
+      "impactSummary": "Infrastructure development to support local manufacturing of mining supplies, reducing import dependence and creating industrial jobs",
+      "relatedEntities": ["Ministry of Mining", "Buzwagi mine site", "Mining equipment manufacturers"],
+      "numbers": {
+        "value": 21,
+        "unit": "factories",
+        "comparison": "total planned (6 built, 15 planned)"
+      },
+      "score": 9
+    },
+    {
+      "type": "news",
+      "headline": "Tanzania Private Sector Credit Reaches Sh43 Trillion as Growth Accelerates",
+      "category": "fintech",
+      "storyType": "corporate",
+      "source": "The Citizen",
+      "sourceUrl": "https://www.thecitizen.co.tz/tanzania/business/tanzania-s-private-sector-poised-for-growth-as-credit-hits-sh43-tr-5335558",
+      "datePublished": "2026-01-23",
+      "keyFacts": [
+        "Private sector credit reaches Sh43 trillion",
+        "Indicates expanding business financing",
+        "Signals growth potential for private sector",
+        "Banks increasing lending to businesses",
+        "Follows period of macroeconomic stabilization"
+      ],
+      "impactSummary": "Major milestone in business financing showing banks' confidence in private sector and increased credit availability for entrepreneurs and corporations",
+      "relatedEntities": ["Commercial banks", "Bank of Tanzania", "Private sector businesses"],
+      "numbers": {
+        "value": 43,
+        "unit": "trillion shillings",
+        "comparison": "total private sector credit"
+      },
+      "score": 8
+    },
+    {
+      "type": "news",
+      "headline": "Mining Ministry to Review Inactive Exploration License Holders",
+      "category": "regulation",
+      "storyType": "policy",
+      "source": "The Chanzo",
+      "sourceUrl": "https://thechanzo.com/2026/01/23/the-chanzo-morning-briefing-tanzania-news-january-23-2026",
+      "datePublished": "2026-01-22",
+      "keyFacts": [
+        "Minister Antony Mavunde announced review on January 22, 2026",
+        "Targets license holders who haven't conducted exploration activities",
+        "Aimed at allocated but unused mining areas",
+        "Part of mining sector efficiency drive",
+        "Could free up mineral-rich areas for active developers"
+      ],
+      "impactSummary": "Regulatory action to ensure mining licenses are actively utilized, potentially opening opportunities for new investors in underexplored areas",
+      "relatedEntities": ["Ministry of Mining", "Mining exploration companies", "Antony Mavunde (Minister)"],
+      "score": 6
+    },
+    {
+      "type": "news",
+      "headline": "Bank of Tanzania Projects 6% Economic Growth for Q1 2026",
+      "category": "regulation",
+      "storyType": "policy",
+      "source": "Xinhua News",
+      "sourceUrl": "https://english.news.cn/africa/20260108/3a0bc283566d483a900b1b2eda86097f/c.html",
+      "datePublished": "2026-01-08",
+      "keyFacts": [
+        "Mainland Tanzania projected at 6% growth for Q1 2026",
+        "Zanzibar economy expected to expand by 7.2%",
+        "Growth driven by agriculture, mining, and construction",
+        "Inflation averaged 3.5% in mainland Tanzania in Q4 2025",
+        "Inflation expected to remain within target range throughout 2026"
+      ],
+      "impactSummary": "Central bank's positive economic outlook signals continued macroeconomic stability and growth momentum into 2026",
+      "relatedEntities": ["Bank of Tanzania", "Zanzibar government"],
+      "numbers": {
+        "value": 6,
+        "unit": "percent",
+        "comparison": "Q1 2026 projected growth"
+      },
+      "score": 5
+    }
+  ],
+  "duplicatesRemoved": [
+    {
+      "headline": "TAWA Signs $24M Investment Deal with GBP Trading",
+      "reason": "Already published as 'tawa-gbp-trading-tourism-24m'",
+      "datePublished": "2026-01-19"
+    },
+    {
+      "headline": "NMB Bank Most Valuable on DSE at 4.2T TZS",
+      "reason": "Already published as 'nmb-bank-most-valuable-jan-2026'",
+      "datePublished": "2026-01-16"
+    },
+    {
+      "headline": "World Bank Projects 6.2% Tanzania Growth for 2026",
+      "reason": "Already published as 'world-bank-growth-forecast-jan-2026'",
+      "datePublished": "2026-01-19"
+    },
+    {
+      "headline": "TANESCO Solar and Grid Upgrade Project",
+      "reason": "Already published as 'tanesco-afd-solar-130m-eur'",
+      "datePublished": "ongoing"
+    }
+  ],
+  "researchNotes": "Research conducted approximately 6 hours after last run. Limited new deal activity but strong news flow on policy changes (mining regulations) and economic indicators (credit growth). Mining sector particularly active with major policy announcements. Disrupt Africa blocked (403 error) but other sources provided adequate coverage."
+}
