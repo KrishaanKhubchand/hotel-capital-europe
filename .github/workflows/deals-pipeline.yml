@@ -127,12 +127,7 @@ jobs:
             ARTICLE_COUNT=$(git diff --staged --name-only | grep "content/articles" | wc -l || echo "0")
             TIMESTAMP=$(date -u +%Y-%m-%dT%H:%M:%SZ)
 
-            git commit -m "Auto-publish: ${ARTICLE_COUNT} articles
-
-Pipeline run: ${TIMESTAMP}
-Mode: ${{ github.event.inputs.mode || 'mixed' }}
-
-Co-Authored-By: Claude <noreply@anthropic.com>"
+            git commit -m "Auto-publish: ${ARTICLE_COUNT} articles - ${TIMESTAMP}"
 
             git push
           fi
