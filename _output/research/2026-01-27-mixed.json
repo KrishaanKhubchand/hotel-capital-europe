@@ -1,0 +1,250 @@
+{
+  "date": "2026-01-27",
+  "mode": "mixed",
+  "timeWindow": {
+    "from": "2026-01-24T00:30:00Z",
+    "to": "2026-01-27T12:00:00Z"
+  },
+  "searchesPerformed": [
+    "Tanzania startup funding 2026",
+    "Tanzania acquisition deal January 2026",
+    "Tanzania investment partnership 2026",
+    "East Africa venture capital Tanzania 2026",
+    "Dar es Salaam fintech funding 2026",
+    "Tanzania business news January 2026",
+    "Bank of Tanzania announcement January 2026",
+    "Tanzania corporate results earnings 2026",
+    "Tanzania M&A merger acquisition 2026",
+    "Tanzania infrastructure project January 2026",
+    "Disrupt Africa Tanzania funding January 2026",
+    "TechCabal Tanzania deal funding 2026",
+    "Tanzania mining deal investment January 2026",
+    "Tanzania fintech mobile money news January 2026",
+    "CRDB Bank NMB Bank Tanzania news January 2026",
+    "Tanzania energy power solar deal January 2026"
+  ],
+  "sourcesChecked": [
+    "WebSearch (Brave)",
+    "The Citizen Tanzania Business",
+    "Daily News Tanzania",
+    "TanzaniaInvest",
+    "Xinhua News",
+    "The Chanzo",
+    "TechCabal",
+    "Disrupt Africa",
+    "Energy Capital & Power",
+    "bne IntelliNews",
+    "PGJ Online",
+    "Fintech Futures"
+  ],
+  "dealsFound": 4,
+  "dealsAfterDedup": 3,
+  "newsFound": 8,
+  "newsAfterDedup": 5,
+  "rejectedForStaleness": [],
+  "deals": [
+    {
+      "type": "deal",
+      "headline": "Tanzania Eyes June Signing for $42 Billion LNG Export Megaproject",
+      "company": "TPDC, Equinor, Shell, Exxon Mobil",
+      "dealType": "partnership",
+      "amount": 42000000000,
+      "currency": "USD",
+      "investors": ["Equinor", "Shell", "Exxon Mobil", "Pavilion Energy", "Medco Energi"],
+      "sector": "energy",
+      "useOfFunds": "Construct LNG plant to unlock 47.13 trillion cubic feet of natural gas deposits, create 100,000+ jobs",
+      "source": "PGJ Online / The Citizen",
+      "sourceUrl": "https://pgjonline.com/news/2026/january/tanzania-eyes-june-deal-for-42-billion-lng-export-megaproject",
+      "datePublished": "2026-01-24",
+      "location": "Tanzania",
+      "keyFacts": [
+        "Commercial discussions concluded, now finalizing legal framework",
+        "Expected to sign before June 2026",
+        "Production expected to start in 8 years",
+        "Will unlock 47.13 trillion cubic feet of natural gas",
+        "Will create more than 100,000 jobs",
+        "Minister Kitila Mkumbo confirmed: 'The deal is done'"
+      ],
+      "score": 15
+    },
+    {
+      "type": "deal",
+      "headline": "Coop Bank Tanzania Launches CooPesa Digital Banking Platform",
+      "company": "Coop Bank Tanzania",
+      "dealType": "product-launch",
+      "amount": null,
+      "currency": null,
+      "investors": [],
+      "sector": "fintech",
+      "useOfFunds": "Digital transformation, mobile banking expansion",
+      "source": "Fintech Futures",
+      "sourceUrl": "https://www.fintechfutures.com/credit-unions-building-societies/coop-bank-tanzania-unveils-coopesa-mobile-app",
+      "datePublished": "2026-01-06",
+      "location": "Dar es Salaam, Tanzania",
+      "keyFacts": [
+        "CooPesa mobile app launched January 6, 2026",
+        "First major digital development from Coop Bank Tanzania",
+        "Bank formed from May 2024 merger of Kilimanjaro Co-operative Bank and Tandahimba Co-operative Bank",
+        "Features: balance inquiries, bill payments (Luku, Startimes), airtime, M-Pesa and Tigo Pesa transfers"
+      ],
+      "score": 7
+    },
+    {
+      "type": "deal",
+      "headline": "EduTrack Tanzania Launches AI-Powered Digital Education System",
+      "company": "EduTrack",
+      "dealType": "product-launch",
+      "amount": null,
+      "currency": null,
+      "investors": [],
+      "sector": "edtech",
+      "useOfFunds": "Pan-African expansion to Kenya, Uganda, Rwanda, Zambia",
+      "source": "Disrupt Africa",
+      "sourceUrl": "https://disruptafrica.com/2026/01/09/tanzanias-edutrack-launches-ai-powered-digital-education-system/",
+      "datePublished": "2026-01-09",
+      "location": "Tanzania",
+      "keyFacts": [
+        "Launched in September 2025, announced January 2026",
+        "AI study support, automated exam preparation, instant summaries",
+        "Student performance analytics and digital academic tools",
+        "Currently operating only in Tanzania",
+        "Founded by Lordrick Julius Meela",
+        "Expansion planned to Kenya, Uganda, Rwanda, Zambia"
+      ],
+      "score": 6
+    }
+  ],
+  "news": [
+    {
+      "type": "news",
+      "headline": "China and Tanzania Launch TAZARA Railway Revitalization Project",
+      "category": "infrastructure",
+      "storyType": "infrastructure",
+      "source": "Ministry of Foreign Affairs of China",
+      "sourceUrl": "https://www.fmprc.gov.cn/mfa_eng/wjbzhd/202601/t20260111_11810542.html",
+      "datePublished": "2026-01-11",
+      "keyFacts": [
+        "Foreign Minister Wang Yi visited Tanzania January 9-10, 2026",
+        "Smooth commencement of TAZARA Railway revitalization project confirmed",
+        "Will implement Joint Statement on Jointly Building the TAZARA Railway Prosperity Belt",
+        "Integrated development along railway corridor planned",
+        "Connecting other infrastructure including railways and ports"
+      ],
+      "impactSummary": "Major infrastructure initiative to revitalize the historic Tanzania-Zambia railway with Chinese support, enhancing regional connectivity and trade",
+      "relatedEntities": ["TAZARA", "China", "Tanzania", "Zambia"],
+      "numbers": null,
+      "score": 10
+    },
+    {
+      "type": "news",
+      "headline": "Tanzania Government Approves Sh1 Billion for Kasamwa-Gamashi Road",
+      "category": "infrastructure",
+      "storyType": "infrastructure",
+      "source": "Daily News Tanzania",
+      "sourceUrl": "https://dailynews.co.tz/tanzania-approves-1bn-for-geita-nyanghwale-road-project/",
+      "datePublished": "2026-01-25",
+      "keyFacts": [
+        "1 billion shillings approved for emergency construction",
+        "18-kilometer Kasamwa-Gamashi road in Geita region",
+        "Project began August 25, 2025",
+        "Expected completion February 27, 2026",
+        "Will strengthen economic link between Nyang'hwale District and Geita Regional HQ"
+      ],
+      "impactSummary": "Strategic road investment improving connectivity in gold-rich Geita region, supporting mining and agricultural logistics",
+      "relatedEntities": ["Geita Regional Government", "Nyang'hwale District"],
+      "numbers": {
+        "value": 1000000000,
+        "unit": "TZS",
+        "comparison": "emergency road funding"
+      },
+      "score": 7
+    },
+    {
+      "type": "news",
+      "headline": "Ntorya Gas Pipeline Arrives Tanzania as First Production Nears",
+      "category": "energy",
+      "storyType": "infrastructure",
+      "source": "Energy Capital & Power",
+      "sourceUrl": "https://energycapitalpower.com/tanzanias-ntorya-gas-project-advances-toward-2026-start-up/",
+      "datePublished": "2026-01-24",
+      "keyFacts": [
+        "Pipeline manufacturing completed",
+        "Delivery to site expected late January 2026",
+        "Civil works contracts awarded for well pad and upstream facilities",
+        "First gas production scheduled Q3 2026",
+        "Led by ARA Petroleum Tanzania and Aminex",
+        "Pipeline connects Ntorya field to Madimba gas processing plant"
+      ],
+      "impactSummary": "Tanzania's Ntorya gas project reaches critical milestone with pipeline delivery, moving toward first domestic gas production in Q3 2026",
+      "relatedEntities": ["ARA Petroleum Tanzania", "Aminex", "Madimba gas plant"],
+      "numbers": null,
+      "score": 9
+    },
+    {
+      "type": "news",
+      "headline": "African Tech M&A Surges 72% as Consolidation Wave Hits Ecosystem",
+      "category": "deals",
+      "storyType": "corporate",
+      "source": "TechCabal",
+      "sourceUrl": "https://techcabal.com/2026/01/23/why-buyouts-are-replacing-funding-rounds-in-african-tech/",
+      "datePublished": "2026-01-23",
+      "keyFacts": [
+        "67 M&A deals in 2025, up 72% from 39 in 2024",
+        "AXIAN acquired Wananchi Group (Tanzania's Simbanet) for $63M",
+        "African startups raised $3.42 billion across 502 deals in 2025",
+        "53% YoY funding increase but 8% decline in deal count",
+        "Ecosystem transitioning from growth to consolidation phase"
+      ],
+      "impactSummary": "Major shift in African tech ecosystem with acqui-hires and consolidation replacing traditional VC funding, with Tanzania's Simbanet among notable acquisitions",
+      "relatedEntities": ["AXIAN Telecom", "Wananchi Group", "Simbanet Tanzania"],
+      "numbers": {
+        "value": 72,
+        "unit": "percent",
+        "comparison": "M&A deal increase YoY"
+      },
+      "score": 8
+    },
+    {
+      "type": "news",
+      "headline": "Prime Minister Fast-Tracks $136 Million Kidunda Dam for Dar es Salaam",
+      "category": "infrastructure",
+      "storyType": "infrastructure",
+      "source": "Circle of Blue",
+      "sourceUrl": "https://www.circleofblue.org/newsletter/the-stream-january-6-2026-tanzanias-largest-city-grapples-with-water-shortages-amid-drought-and-heat/",
+      "datePublished": "2026-01-06",
+      "keyFacts": [
+        "Prime Minister Mwigulu Nchemba directed Ministry of Water to accelerate project",
+        "Kidunda Dam will cost $136 million",
+        "Will increase water flows to Dar es Salaam by 90 million liters per day",
+        "Addresses ongoing water crisis in 8-million-strong capital",
+        "Residents currently relying on water trucks and private suppliers"
+      ],
+      "impactSummary": "Critical infrastructure investment to address Dar es Salaam's acute water shortage crisis affecting 8 million residents",
+      "relatedEntities": ["Ministry of Water", "Prime Minister's Office", "DAWASA"],
+      "numbers": {
+        "value": 136000000,
+        "unit": "USD",
+        "comparison": "Kidunda Dam project cost"
+      },
+      "score": 9
+    }
+  ],
+  "duplicatesRemoved": [
+    {
+      "headline": "Bank of Tanzania Holds Rate at 5.75%",
+      "reason": "Already in pending drafts as 'bot-rate-hold-jan-2026'",
+      "datePublished": "2026-01-08"
+    },
+    {
+      "headline": "BoT Islamic Banking Regulations",
+      "reason": "Already in pending drafts as 'bot-islamic-banking-regulations-jan-2026'",
+      "datePublished": "2026-01-20"
+    },
+    {
+      "headline": "Tanzania-US Critical Minerals Partnership",
+      "reason": "Already in pending drafts as 'tanzania-us-graphite-partnership-jan-2026'",
+      "datePublished": "2026-01-22"
+    }
+  ],
+  "researchNotes": "Research conducted 3 days after last run (Jan 24). Found significant new developments including LNG project finalization announcement (highest priority), TAZARA revitalization commencement, Ntorya gas pipeline delivery, and Kidunda Dam acceleration. Tech ecosystem context shows shift toward M&A/consolidation with Tanzania's Simbanet acquisition noted. Strong news flow on infrastructure development. Fintech activity limited to Coop Bank digital launch."
+}

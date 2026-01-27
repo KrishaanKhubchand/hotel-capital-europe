@@ -1,8 +1,8 @@
 {
-  "lastResearchRun": "2026-01-24T00:30:00Z",
+  "lastResearchRun": "2026-01-27T12:00:00Z",
   "lastResearchMode": "mixed",
-  "lastWriteRun": "2026-01-24T20:20:00Z",
-  "lastPublishRun": "2026-01-23T19:30:00Z",
+  "lastWriteRun": "2026-01-27T12:30:00Z",
+  "lastPublishRun": "2026-01-27T13:00:00Z",
   "publishedSlugs": [
     "tanesco-afd-solar-130m-eur",
     "lifezone-metals-kabanga-nickel-75m",
@@ -12,19 +12,18 @@
     "bot-rate-hold-jan-2026",
     "world-bank-growth-forecast-jan-2026",
     "eacop-79-percent-jan-2026",
-    "nmb-bank-most-valuable-jan-2026"
-  ],
-  "pendingDrafts": [
-    "tanzania-mining-local-content-20-categories",
-    "tanzania-mining-hub-buzwagi-21-factories",
-    "stanbic-crdb-sukuk-third-tranche",
-    "tanzania-private-sector-credit-43t",
+    "nmb-bank-most-valuable-jan-2026",
+    "afdb-climate-grant-24b-jan-2026",
+    "airtel-africa-tech-fellowship-500k",
     "bot-islamic-banking-regulations-jan-2026",
     "ntorya-gas-first-production-jan-2026",
     "tanzania-us-graphite-partnership-jan-2026",
-    "afdb-climate-grant-24b-jan-2026",
-    "airtel-africa-tech-fellowship-500k"
+    "tanzania-lng-42b-june-signing-jan-2026",
+    "tazara-railway-revitalization-china-jan-2026",
+    "kidunda-dam-136m-fast-track-jan-2026",
+    "coop-bank-coopesa-digital-banking-jan-2026"
   ],
+  "pendingDrafts": [],
   "fingerprints": {
     "tanesco-afd-solar-130m-eur": {
       "company": "tanesco",
@@ -55,6 +54,11 @@
       "company": "airtel africa foundation",
       "amount": 500000,
       "type": "grant"
+    },
+    "tanzania-lng-42b-june-signing-jan-2026": {
+      "company": "tpdc",
+      "amount": 42000000000,
+      "type": "partnership"
     }
   },
   "newsFingerprints": {
@@ -89,6 +93,18 @@
     "afdb-climate-grant-24b-jan-2026": {
       "topic": "climate funding",
       "date": "2026-01-15"
+    },
+    "tazara-railway-revitalization-china-jan-2026": {
+      "topic": "infrastructure",
+      "date": "2026-01-11"
+    },
+    "kidunda-dam-136m-fast-track-jan-2026": {
+      "topic": "infrastructure",
+      "date": "2026-01-06"
+    },
+    "coop-bank-coopesa-digital-banking-jan-2026": {
+      "topic": "fintech",
+      "date": "2026-01-06"
     }
   },
   "rejectedForStaleness": [
