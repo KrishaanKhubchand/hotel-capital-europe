@@ -1,8 +1,8 @@
 {
-  "lastResearchRun": "2026-01-27T12:00:00Z",
+  "lastResearchRun": "2026-01-28T16:00:00Z",
   "lastResearchMode": "mixed",
-  "lastWriteRun": "2026-01-27T12:30:00Z",
-  "lastPublishRun": "2026-01-27T13:00:00Z",
+  "lastWriteRun": "2026-01-28T16:30:00Z",
+  "lastPublishRun": "2026-01-28T17:00:00Z",
   "publishedSlugs": [
     "tanesco-afd-solar-130m-eur",
     "lifezone-metals-kabanga-nickel-75m",
@@ -21,7 +21,11 @@
     "tanzania-lng-42b-june-signing-jan-2026",
     "tazara-railway-revitalization-china-jan-2026",
     "kidunda-dam-136m-fast-track-jan-2026",
-    "coop-bank-coopesa-digital-banking-jan-2026"
+    "coop-bank-coopesa-digital-banking-jan-2026",
+    "sinoam-fund-5bn-investment-push-jan-2026",
+    "universal-health-insurance-launch-jan-2026",
+    "south-korea-minerals-tech-centre-16m-jan-2026",
+    "mining-revenue-surge-targets-exceeded-jan-2026"
   ],
   "pendingDrafts": [],
   "fingerprints": {
@@ -58,6 +62,16 @@
     "tanzania-lng-42b-june-signing-jan-2026": {
       "company": "tpdc",
       "amount": 42000000000,
+      "type": "partnership"
+    },
+    "sinoam-fund-5bn-investment-push-jan-2026": {
+      "company": "sinoam llc",
+      "amount": 5000000000,
+      "type": "partnership"
+    },
+    "south-korea-minerals-tech-centre-16m-jan-2026": {
+      "company": "tanzania geological survey",
+      "amount": 16500000,
       "type": "partnership"
     }
   },
@@ -105,6 +119,14 @@
     "coop-bank-coopesa-digital-banking-jan-2026": {
       "topic": "fintech",
       "date": "2026-01-06"
+    },
+    "universal-health-insurance-launch-jan-2026": {
+      "topic": "healthcare policy",
+      "date": "2026-01-27"
+    },
+    "mining-revenue-surge-targets-exceeded-jan-2026": {
+      "topic": "mining revenue",
+      "date": "2026-01-27"
     }
   },
   "rejectedForStaleness": [

@@ -1,0 +1,220 @@
+{
+  "date": "2026-01-28",
+  "mode": "mixed",
+  "timeWindow": {
+    "from": "2026-01-27T12:00:00Z",
+    "to": "2026-01-28T16:00:00Z"
+  },
+  "searchesPerformed": [
+    "Tanzania startup funding 2026",
+    "Tanzania acquisition deal January 2026",
+    "Tanzania investment partnership 2026",
+    "East Africa venture capital Tanzania 2026",
+    "Dar es Salaam fintech funding 2026",
+    "Tanzania business news January 2026",
+    "Bank of Tanzania announcement January 2026",
+    "Tanzania corporate earnings results 2026",
+    "Tanzania mining sector news January 2026",
+    "Tanzania infrastructure project January 2026",
+    "CRDB NMB Vodacom Tanzania news January 2026"
+  ],
+  "sourcesChecked": [
+    "The Citizen Tanzania",
+    "TanzaniaInvest",
+    "Disrupt Africa",
+    "Daily News Tanzania",
+    "The Chanzo",
+    "Energy Capital & Power"
+  ],
+  "dealsFound": 5,
+  "dealsAfterDedup": 4,
+  "newsFound": 6,
+  "newsAfterDedup": 4,
+  "rejectedForStaleness": [],
+  "deals": [
+    {
+      "type": "deal",
+      "headline": "Sino-American Fund Targets $5 Billion Investment Push in Tanzania",
+      "company": "SinoAm LLC (Sino-American Global Fund)",
+      "dealType": "partnership",
+      "amount": 5000000000,
+      "currency": "USD",
+      "investors": ["SinoAm LLC"],
+      "sector": "infrastructure",
+      "useOfFunds": "Energy and power infrastructure, transport and logistics, industrial and manufacturing development, urban and property projects",
+      "source": "The Citizen Tanzania",
+      "sourceUrl": "https://thecitizen.co.tz/tanzania/business/sino-american-fund-targets-5bn-investment-push-in-tanzania--5340528",
+      "datePublished": "2026-01-28",
+      "location": "Tanzania",
+      "keyFacts": [
+        "SinoAm LLC pledges up to $5 billion across key sectors",
+        "Aligns with Tanzania's Vision 2050 development priorities",
+        "Emphasis on public-private partnerships",
+        "Follow-up engagements expected in coming months",
+        "Feasibility studies and project prioritization as next steps"
+      ],
+      "keyPeople": [
+        "Prof Kitila Mkumbo (Minister of State)",
+        "Najib Choufani (SinoAm Chairman)",
+        "Tarek Choufani (SinoAm Managing Director)"
+      ],
+      "score": 15
+    },
+    {
+      "type": "deal",
+      "headline": "Stanbic Bank Leads Sh5 Billion Makazi Bond for Housing Finance",
+      "company": "First Housing Finance Tanzania (FHF)",
+      "dealType": "fundraising",
+      "amount": 5000000000,
+      "currency": "TZS",
+      "investors": ["Domestic institutional investors"],
+      "sector": "fintech",
+      "useOfFunds": "Expand mortgage lending operations, stimulate employment in construction sector",
+      "source": "The Citizen Tanzania",
+      "sourceUrl": "https://thecitizen.co.tz/tanzania/business/stanbic-bank-leads-sh5bn-makazi-bond-to-revolutionise-housing-finance-5340534",
+      "datePublished": "2026-01-28",
+      "location": "Dar es Salaam, Tanzania",
+      "keyFacts": [
+        "Inaugural Sh5 billion tranche with Sh3 billion greenshoe option",
+        "Stanbic Bank Tanzania as lead arranger",
+        "FHF holds 5.3% of Tanzania's mortgage market",
+        "Tanzania's first dedicated non-banking mortgage lender",
+        "Combines commercial returns with development impact"
+      ],
+      "score": 10
+    },
+    {
+      "type": "deal",
+      "headline": "South Korea to Invest $16.5M in Tanzania Minerals Technology Centre",
+      "company": "Tanzania Geological Survey / KIGAM",
+      "dealType": "partnership",
+      "amount": 16500000,
+      "currency": "USD",
+      "investors": ["Korea Institute of Geoscience and Mineral Resources (KIGAM)"],
+      "sector": "mining",
+      "useOfFunds": "Mineral technology centre, national digital mineral resources information system, capacity-building, ESG support",
+      "source": "The Citizen Tanzania",
+      "sourceUrl": "https://thecitizen.co.tz/tanzania/business/tanzania-s-korea-partner-to-establish-modern-minerals-tech-centre-5339596",
+      "datePublished": "2026-01-27",
+      "location": "Tanzania",
+      "keyFacts": [
+        "KRW 21.8 billion (approximately USD 16.5 million or TZS 40 billion)",
+        "Five-year project from 2027 to 2031",
+        "Initial focus on nickel exploration",
+        "Plans to benefit small-scale miners through specialized training",
+        "Partnership between Tanzania Geological Survey and KIGAM"
+      ],
+      "keyPeople": [
+        "Anthony Mavunde (Minister for Minerals)",
+        "Seong Jun Cho (KIGAM expert)"
+      ],
+      "score": 11
+    },
+    {
+      "type": "deal",
+      "headline": "EACOP and REA Sign Sh7.5 Billion Deal for Village Electrification",
+      "company": "EACOP / Rural Energy Agency",
+      "dealType": "partnership",
+      "amount": 7500000000,
+      "currency": "TZS",
+      "investors": ["EACOP", "Rural Energy Agency (REA)"],
+      "sector": "energy",
+      "useOfFunds": "Hamlet Electrification Initiative along 1,443-kilometer pipeline route",
+      "source": "The Citizen Tanzania",
+      "sourceUrl": "https://thecitizen.co.tz/tanzania/business/eacop-rea-in-sh7-5-billion-deal-to-bring-electricity-to-villages-along-pipeline-route-5338450",
+      "datePublished": "2026-01-26",
+      "location": "Eight regions: Kagera, Geita, Shinyanga, Tabora, Singida, Dodoma, Manyara, Tanga",
+      "keyFacts": [
+        "EACOP contributes Sh2.5 billion annually",
+        "REA contributes Sh5 billion annually",
+        "Five-year program",
+        "Benefits over 17,000 streets and neighborhoods",
+        "Distribution begins in Kagera and continues to Tanga"
+      ],
+      "score": 9
+    }
+  ],
+  "news": [
+    {
+      "type": "news",
+      "headline": "Tanzania Launches Universal Health Insurance Scheme at TZS 150,000 Per Household",
+      "category": "regulation",
+      "storyType": "policy",
+      "source": "TanzaniaInvest",
+      "sourceUrl": "https://www.tanzaniainvest.com/finance/insurance/universal-health-insurance-scheme-launch",
+      "datePublished": "2026-01-27",
+      "keyFacts": [
+        "Annual premium TZS 150,000 per household",
+        "Covers up to six members (principal, spouse, four dependents)",
+        "Implementation began January 26, 2026",
+        "Vulnerable populations receive free government-funded coverage",
+        "Scheme named 'Bima ya Afya kwa Wote'"
+      ],
+      "impactSummary": "Major healthcare reform ensures all citizens have access to quality, sustainable healthcare through registered insurance schemes",
+      "relatedEntities": ["Ministry of Health", "Tanzania Insurance Regulatory Authority (TIRA)"],
+      "keyPeople": [
+        "Mohamed Mchengerwa (Minister of Health)",
+        "Dr. Baghayo Saqware (Commissioner of Insurance)"
+      ],
+      "score": 12
+    },
+    {
+      "type": "news",
+      "headline": "Africa Pension Fund Launches Ziada Fund Money Market Scheme",
+      "category": "fintech",
+      "storyType": "corporate",
+      "source": "The Citizen Tanzania",
+      "sourceUrl": "https://thecitizen.co.tz/tanzania/business/what-launch-of-ziada-fund-means-for-investors-seeking-new-options-5339588",
+      "datePublished": "2026-01-27",
+      "keyFacts": [
+        "Launched January 26, 2026",
+        "Money market unit trust with embedded life insurance",
+        "Initial offer period: January 26 - February 25, 2026",
+        "Funds accessible within three working days",
+        "Life insurance coverage at NAV of 250,000 TZS",
+        "Distributed through seven collecting banks and DSE dealing members"
+      ],
+      "impactSummary": "New investment vehicle offers retail investors accessible entry to capital markets with added insurance protection",
+      "relatedEntities": ["Africa Pension Fund Limited (APeF)", "Alliance Life Assurance", "National Bank of Commerce"],
+      "score": 8
+    },
+    {
+      "type": "news",
+      "headline": "Mining Sector Revenue Surges Past Targets; Cement Producers Face Price Violation Crackdown",
+      "category": "mining",
+      "storyType": "policy",
+      "source": "The Chanzo",
+      "sourceUrl": "https://thechanzo.com/2026/01/27/tanzanias-mining-sector-revenue-surges-past-targets",
+      "datePublished": "2026-01-27",
+      "keyFacts": [
+        "Ministry of Mining collected Sh311.80 billion (Nov 2025 - Jan 25, 2026)",
+        "Exceeded target by 11%",
+        "Bank of Tanzania purchased 17.03 tonnes of gold valued at Sh4.97 trillion",
+        "Gold exports generated record US$4.4 billion in 2025",
+        "48-hour ultimatum issued to Twiga Cement and Tanga Cement for price violations"
+      ],
+      "impactSummary": "Strong mining sector performance supports government revenue, while regulatory enforcement intensifies on domestic pricing compliance",
+      "relatedEntities": ["Ministry of Mining", "Bank of Tanzania", "Twiga Cement", "Tanga Cement"],
+      "keyPeople": ["Anthony Mavunde (Minister for Minerals)", "Dr. Steven Kiruswa (Deputy Minister)"],
+      "score": 10
+    },
+    {
+      "type": "news",
+      "headline": "DSE Week 4 2026: Equity Turnover Explodes to TZS 82.85 Billion",
+      "category": "fintech",
+      "storyType": "corporate",
+      "source": "TanzaniaInvest",
+      "sourceUrl": "https://www.tanzaniainvest.com/finance/capitalmarkets/dse-exchange-report-week-4-2026",
+      "datePublished": "2026-01-26",
+      "keyFacts": [
+        "AFRIPRISE gained +69.79%",
+        "MBP gained +60.85%",
+        "Record equity turnover of TZS 82.85 billion",
+        "Continued strong momentum from previous weeks"
+      ],
+      "impactSummary": "Dar es Salaam Stock Exchange continues strong 2026 start with explosive trading volumes and price gains",
+      "relatedEntities": ["Dar es Salaam Stock Exchange", "AFRIPRISE", "MBP"],
+      "score": 7
+    }
+  ]
+}
