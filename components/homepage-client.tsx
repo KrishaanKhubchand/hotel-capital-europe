@@ -6,27 +6,9 @@ import Image from "next/image"
 import { useRouter } from "next/navigation"
 import { useMutation } from "convex/react"
 import { api } from "@/convex/_generated/api"
+import { PublicationConfig, publications } from "@/lib/config/publications"
 
-const categories = [
-  { id: "all", label: "All" },
-  { id: "deals", label: "Deals" },
-  { id: "regulation", label: "Regulation" },
-  { id: "mining", label: "Mining & Resources" },
-  { id: "agriculture", label: "Agriculture" },
-  { id: "infrastructure", label: "Infrastructure" },
-  { id: "fintech", label: "Fintech & Tech" },
-  { id: "tourism", label: "Tourism" },
-]
-
-const categoryColors: Record<string, string> = {
-  deals: "text-blue-700",
-  regulation: "text-amber-700",
-  mining: "text-emerald-700",
-  agriculture: "text-green-700",
-  infrastructure: "text-violet-700",
-  fintech: "text-indigo-700",
-  tourism: "text-rose-700",
-}
+const defaultConfig = publications.tbj
 
 interface Article {
   slug: string
@@ -44,6 +26,8 @@ interface Article {
 interface Props {
   mainStories: Article[]
   sidebarStories: Article[]
+  publicationConfig?: PublicationConfig
+  isPreview?: boolean
 }
 
 function formatDate(dateString: string): string {
@@ -55,7 +39,21 @@ function formatDate(dateString: string): string {
   })
 }
 
-export function HomepageClient({ mainStories, sidebarStories }: Props) {
+export function HomepageClient({
+  mainStories,
+  sidebarStories,
+  publicationConfig,
+  isPreview = false,
+}: Props) {
+  const config = publicationConfig || defaultConfig
+  const categories = config.categories
+
+  // Build category colors map from config
+  const categoryColors: Record<string, string> = {}
+  for (const cat of categories) {
+    categoryColors[cat.id] = cat.color
+  }
+
   const [activeCategory, setActiveCategory] = useState("all")
   const [email, setEmail] = useState("")
   const [isSubmitting, setIsSubmitting] = useState(false)
@@ -102,6 +100,16 @@ export function HomepageClient({ mainStories, sidebarStories }: Props) {
 
   return (
     <div className="min-h-screen bg-[#faf9f7]">
+      {/* Preview Banner */}
+      {isPreview && (
+        <div className="bg-violet-600 text-white text-center py-2 text-sm font-medium">
+          Preview Mode: {config.name}
+          <Link href="/variations" className="ml-4 underline hover:no-underline">
+            Back to Variations
+          </Link>
+        </div>
+      )}
+
       {/* Top Bar */}
       <div className="border-b border-stone-300">
         <div className="max-w-7xl mx-auto px-4 py-2 flex justify-between items-center text-sm">
@@ -112,7 +120,8 @@ export function HomepageClient({ mainStories, sidebarStories }: Props) {
             </Link>
             <Link
               href="#"
-              className="bg-stone-900 text-white px-4 py-1.5 rounded hover:bg-stone-800 transition-colors font-medium"
+              className={`bg-${config.accentColor} text-white px-4 py-1.5 rounded hover:opacity-90 transition-opacity font-medium`}
+              style={{ backgroundColor: "#1c1917" }}
             >
               Subscribe
             </Link>
@@ -123,13 +132,13 @@ export function HomepageClient({ mainStories, sidebarStories }: Props) {
       {/* Masthead */}
       <header className="border-b-4 border-stone-900">
         <div className="max-w-7xl mx-auto px-4 py-6 text-center">
-          <Link href="/">
+          <Link href={isPreview ? `/variations/${config.id}` : "/"}>
             <h1 className="font-serif text-4xl md:text-5xl tracking-wide text-stone-900" style={{ fontFamily: "Crimson Text, serif" }}>
-              TANZANIA BUSINESS JOURNAL
+              {config.name}
             </h1>
           </Link>
           <p className="text-sm text-stone-500 mt-1 tracking-widest uppercase">
-            Intelligence for East African business
+            {config.tagline}
           </p>
         </div>
       </header>
@@ -138,19 +147,19 @@ export function HomepageClient({ mainStories, sidebarStories }: Props) {
       <nav className="border-b border-stone-200 sticky top-0 bg-[#faf9f7] z-40">
         <div className="max-w-7xl mx-auto px-4">
           <div className="flex items-center justify-center gap-8 py-3">
-            <Link href="/" className="text-sm font-medium text-stone-900 hover:text-stone-600 transition-colors">
+            <Link href={isPreview ? `/variations/${config.id}` : "/"} className="text-sm font-medium text-stone-900 hover:text-stone-600 transition-colors">
               Home
             </Link>
-            <Link href="/about" className="text-sm font-medium text-stone-600 hover:text-stone-900 transition-colors">
+            <Link href={isPreview ? "#" : "/about"} className="text-sm font-medium text-stone-600 hover:text-stone-900 transition-colors">
               About
             </Link>
-            <Link href="/resources" className="text-sm font-medium text-stone-600 hover:text-stone-900 transition-colors">
+            <Link href={isPreview ? "#" : "/resources"} className="text-sm font-medium text-stone-600 hover:text-stone-900 transition-colors">
               Resources
             </Link>
-            <Link href="/reports" className="text-sm font-medium text-stone-600 hover:text-stone-900 transition-colors">
+            <Link href={isPreview ? "#" : "/reports"} className="text-sm font-medium text-stone-600 hover:text-stone-900 transition-colors">
               Special Reports
             </Link>
-            <Link href="/timeline" className="text-sm font-medium text-stone-600 hover:text-stone-900 transition-colors">
+            <Link href={isPreview ? "#" : "/timeline"} className="text-sm font-medium text-stone-600 hover:text-stone-900 transition-colors">
               Timeline
             </Link>
           </div>
@@ -167,11 +176,11 @@ export function HomepageClient({ mainStories, sidebarStories }: Props) {
                 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-stone-800 mb-4 leading-tight"
                 style={{ fontFamily: "Crimson Text, serif" }}
               >
-                The weekly round-up for Tanzania business professionals
+                {config.heroHeadline}
               </h2>
 
               <p className="text-stone-600 text-base md:text-lg mb-8 max-w-xl leading-relaxed">
-                Get the free weekly email covering deals, regulation, mining, agriculture, infrastructure, tourism, and fintech across Tanzania and East Africa.
+                {config.heroDescription}
               </p>
 
               {/* Subscribe Form */}
@@ -198,7 +207,7 @@ export function HomepageClient({ mainStories, sidebarStories }: Props) {
               )}
 
               <p className="text-stone-500 text-xs mt-4">
-                Join business leaders across Tanzania and East Africa. Unsubscribe anytime.
+                {config.heroCtaSubtext}
               </p>
             </div>
 
@@ -226,7 +235,7 @@ export function HomepageClient({ mainStories, sidebarStories }: Props) {
                         className="text-lg font-bold tracking-wide text-[#d4c5a9]"
                         style={{ fontFamily: "Crimson Text, serif" }}
                       >
-                        Tanzania Business Journal
+                        {config.name.split(" ").slice(0, 3).join(" ")}
                       </h3>
                     </div>
 
@@ -236,22 +245,15 @@ export function HomepageClient({ mainStories, sidebarStories }: Props) {
                         className="text-base font-semibold text-stone-900 mb-3 leading-snug"
                         style={{ fontFamily: "Crimson Text, serif" }}
                       >
-                        Welcome to <em>Weekly Round-Up</em>!
+                        {config.phoneContent.welcomeText}
                       </p>
 
                       <p className="text-sm text-stone-600 leading-relaxed mb-4">
-                        Every week we bring you the deals, policy shifts, and market moves
-                        shaping East Africa's fastest-growing economy.
-                      </p>
-
-                      <p className="text-sm text-stone-600 leading-relaxed mb-4">
-                        From mining expansions to fintech funding rounds,
-                        we make sure you never miss what matters.
+                        {config.phoneContent.description}
                       </p>
 
                       <p className="text-sm text-stone-600 leading-relaxed">
-                        This week: World Bank projects <strong>6.2% GDP growth</strong>,
-                        M-Kopa raises $25M, and China commits to TAZARA...
+                        {config.phoneContent.highlight}
                       </p>
                     </div>
                   </div>
@@ -313,7 +315,7 @@ export function HomepageClient({ mainStories, sidebarStories }: Props) {
 
                     {/* Headline */}
                     <h2 className="font-serif text-xl md:text-2xl font-bold text-stone-900 mb-3 leading-tight" style={{ fontFamily: "Crimson Text, serif" }}>
-                      <Link href={`/article/${article.slug}`} className="hover:text-stone-600 transition-colors">
+                      <Link href={isPreview ? "#" : `/article/${article.slug}`} className="hover:text-stone-600 transition-colors">
                         {article.headline}
                       </Link>
                     </h2>
@@ -382,7 +384,7 @@ export function HomepageClient({ mainStories, sidebarStories }: Props) {
                       )}
                     </div>
                     <h4 className="font-serif font-semibold text-stone-900 group-hover:text-stone-600 cursor-pointer transition-colors leading-snug" style={{ fontFamily: "Crimson Text, serif" }}>
-                      <Link href={`/article/${article.slug}`}>
+                      <Link href={isPreview ? "#" : `/article/${article.slug}`}>
                         {article.headline}
                       </Link>
                     </h4>
@@ -398,32 +400,24 @@ export function HomepageClient({ mainStories, sidebarStories }: Props) {
                 Market Pulse
               </h3>
               <div className="space-y-3 text-sm">
-                <div className="flex justify-between">
-                  <span className="text-stone-600">Tanzania GDP (2025)</span>
-                  <span className="font-semibold text-stone-900">$85.4B</span>
-                </div>
-                <div className="flex justify-between">
-                  <span className="text-stone-600">TSE All Share Index</span>
-                  <span className="font-semibold text-emerald-600">+12.4% YTD</span>
-                </div>
-                <div className="flex justify-between">
-                  <span className="text-stone-600">Gold Production</span>
-                  <span className="font-semibold text-stone-900">52.3 tonnes</span>
-                </div>
-                <div className="flex justify-between">
-                  <span className="text-stone-600">FDI Inflows (2025)</span>
-                  <span className="font-semibold text-emerald-600">$1.8B</span>
-                </div>
+                {config.marketPulse.map((item, idx) => (
+                  <div key={idx} className="flex justify-between">
+                    <span className="text-stone-600">{item.label}</span>
+                    <span className={`font-semibold ${item.change?.startsWith("+") ? "text-emerald-600" : "text-stone-900"}`}>
+                      {item.value}
+                    </span>
+                  </div>
+                ))}
               </div>
             </div>
 
             {/* About Box */}
             <div className="bg-stone-100 rounded-lg p-5">
               <h3 className="font-serif text-lg font-bold text-stone-900 mb-2" style={{ fontFamily: "Crimson Text, serif" }}>
-                About TBJ
+                About {config.name.split(" ").slice(0, 2).join(" ")}
               </h3>
               <p className="text-sm text-stone-600 leading-relaxed">
-                Tanzania Business Journal is the leading weekly publication for business professionals covering Tanzania's economy. We cover deals, regulation, mining, agriculture, infrastructure, and the leaders shaping East Africa's fastest-growing market.
+                {config.aboutText}
               </p>
             </div>
           </aside>

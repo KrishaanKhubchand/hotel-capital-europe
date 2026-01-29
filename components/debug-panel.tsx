@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 import Link from "next/link"
-import { X, Bug } from "lucide-react"
+import { X, Bug, Sparkles } from "lucide-react"
 
 export function DebugPanel() {
   const [isOpen, setIsOpen] = useState(false)
@@ -44,6 +44,20 @@ export function DebugPanel() {
               <X className="w-4 h-4" />
             </button>
           </div>
+
+          {/* Variations Link - Featured */}
+          <div className="p-2">
+            <Link
+              href="/variations"
+              className="flex items-center gap-2 px-2 py-2.5 bg-violet-600 hover:bg-violet-500 rounded transition-colors"
+            >
+              <Sparkles className="w-4 h-4" />
+              <span className="font-medium">Publication Variations</span>
+            </Link>
+          </div>
+
+          {/* Divider */}
+          <div className="border-t border-gray-700 mx-2" />
 
           {/* Links */}
           <div className="p-2 space-y-1">
